@@ -1,0 +1,6 @@
+name = "basic-conjecture"
+defaultTargets = ["BasicConjecture"]
+
+[[lean_lib]]
+name = "BasicConjecture"
+moreLeanArgs = ["-DwarningAsError=true"]
