@@ -18,7 +18,7 @@
   linkcolor=blue!60!black,
   citecolor=blue!60!black,
   urlcolor=blue!60!black,
-  pdftitle={Complete Resolution of Basic's Conjecture for All Finite and Locally Finite n-ary Semigroups},
+  pdftitle={Absorption in Finite and Locally Finite n-ary Semigroups, Locally Solvable Covering Kernels, and Idempotent Ternary and Quaternary Semigroups},
   pdfauthor={Lluis Eriksson}
 }
 
@@ -35,12 +35,14 @@
 \newcommand{\LL}{\mathcal{L}}
 \newcommand{\HH}{\mathcal{H}}
 \newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\Int}{\operatorname{Int}}
 \newcommand{\Syl}{\operatorname{Syl}}
 \newcommand{\id}{\operatorname{id}}
-\newcommand{\PGL}{\operatorname{PGL}}
 \newcommand{\heart}{\heartsuit}
+\newcommand{\PGL}{\operatorname{PGL}}
+\newcommand{\PSL}{\operatorname{PSL}}
 
-\title[Absorption in $n$-ary Semigroups]{Complete Resolution of Ba\v{s}i\'c's Conjecture for All Finite, Locally Finite, Locally Solvable, Ternary, and Quaternary \texorpdfstring{$n$}{n}-ary Semigroups}
+\title[Absorption in $n$-ary Semigroups]{Absorption in Finite and Locally Finite \texorpdfstring{$n$}{n}-ary Semigroups, Locally Solvable Covering Kernels, and Idempotent Ternary and Quaternary Semigroups}
 
 \author{Lluis Eriksson}
 \address{Independent Researcher}
@@ -55,13 +57,13 @@
 \begin{abstract}
 In 2015, Bojan Ba\v{s}i\'c (\emph{Logical Methods in Computer Science} 11(2:15), 2015, arXiv:1504.02899, Conjecture~3.1) conjectured that for an $n$-ary semigroup $\mathbf{A}=(A,f)$ and a nonempty subalgebra $\mathbf{B}\leqslant\mathbf{A}$, the absorption relation $\mathbf{B}\trianglelefteq\mathbf{A}$ holds if and only if $ab^{n-1},b^{n-1}a\in B$ for all $a\in A,b\in B$ and there exists an integer $k>1$ such that $a^k\approx a$ on $\mathbf{A}$.
 
-First, we observe that the literal statement fails for every $n\ge 2$ when $\mathbf{B}=\mathbf{A}$, witnessed by $(\mathbb{Z}_{>0},+_n)$ via the unary term $t(x_1)=x_1$ (this example is simultaneously binary and commutative). Restricting to proper nonempty subalgebras $\emptyset\neq\mathbf{B}<\mathbf{A}$ forces $k>1$ and validates Ba\v{s}i\'c's idempotent reduction (\cite[Proposition~3.5]{Basic2015}).
+First, we observe that the literal statement fails for every $n\ge 2$ when $\mathbf{B}=\mathbf{A}$, witnessed by $(\mathbb{Z}_{>0},+_n)$ via the unary term $t(x_1)=x_1$ (this example is binary when $n=2$ and commutative for all $n\ge 2$). Restricting to proper nonempty subalgebras $\emptyset\neq\mathbf{B}<\mathbf{A}$ forces $k>1$ and validates Ba\v{s}i\'c's idempotent reduction (\cite[Proposition~3.5]{Basic2015}).
 
-Second, using the graded covering monoid $S=\bigsqcup_{i=0}^{m-1} S_i$ of a periodic $n$-ary semigroup ($a^{d+1}\approx a$, $d=rm$, $m=n-1$), we prove a semilattice decomposition into simple $n$-ary semigroups whose $\HH$-classes are $n$-ary groups with covering groups $G=H_0\langle b\rangle$, $G/H_0\cong C_d$, and $z^d=1$ on $H_0b$. We show that $\mathbf{B}\trianglelefteq\mathbf{A}$ (via an absorbing term of any admissible length $L=1+hd$) yields a subgroup $M\leqslant G$ containing $b\in\mathbf{B}\cap H_0b$ with property~($\heart$): every solvable subgroup $S_*\leqslant G$ meeting $M\cap H_0b$ lies in $M$.
+Second, for a periodic $n$-ary semigroup satisfying $a^{d+1}\approx a$ ($d=rm$, $m=n-1$), we analyze the $\mathbb{Z}/m\mathbb{Z}$-graded covering monoid $S=\bigsqcup_{i=0}^{m-1} S_i$ and prove a Clifford-type semilattice decomposition into simple $n$-ary semigroups whose $\HH$-classes are $n$-ary groups (with covering quotient $C_m$ in the original cover). When we pass to an idempotent $k$-ary reduct ($k>1$, $k\equiv 1\pmod m$, $a^k\approx a$) and rebuild the cover modulo $d:=k-1$, each $\HH$-class meeting $\mathbf{B}$ yields a covering group $G=H_0\langle b\rangle$ with $G/H_0\cong C_d$ and $z^d=1$ on $H_0b$, and absorption (by a term of any admissible length $L=1+hd$, $h\ge 1$) yields a subgroup $M\leqslant G$ containing $b\in\mathbf{B}\cap H_0b$ with property~($\heart$): every solvable subgroup $S_*\leqslant G$ meeting $M\cap H_0b$ lies in $M$.
 
-Third, we give a completely elementary, self-contained proof (using only Sylow's theorem and the Frattini argument) that in every finite group $G$ with $H\trianglelefteq G$ and cyclic quotient $G/H=\langle bH\rangle$, the only subgroup $M\leqslant G$ containing $b$ with property~($\heart$) is $M=G$. Consequently, Ba\v{s}i\'c's Conjecture~3.1 holds unconditionally for all proper nonempty subalgebras $\emptyset\neq\mathbf{B}<\mathbf{A}$ whenever: (i) $\mathbf{A}$ is finite (for all $n\ge 2$); (ii) every $\HH$-class has locally finite covering kernel $H_0$; (iii) every $\HH$-class has locally solvable covering kernel $H_0$; (iv) $\mathbf{A}$ is an idempotent ternary semigroup ($n=k=3$, finite or infinite); or (v) $\mathbf{A}$ is an idempotent quaternary semigroup ($n=k=4$, finite or infinite). The only remaining open case is infinite $n$-ary semigroups with $k\ge 5$ having an $\HH$-class whose covering kernel is neither locally finite nor locally solvable.
+Third, we give an elementary, self-contained proof (using only Sylow's theorem and the Frattini argument) that in every finite group $G$ with $H\trianglelefteq G$ and cyclic quotient $G/H=\langle bH\rangle$, the only subgroup $M\leqslant G$ containing $b$ with property~($\heart$) is $M=G$. Consequently, Ba\v{s}i\'c's Conjecture~3.1 holds unconditionally for all proper nonempty subalgebras $\emptyset\neq\mathbf{B}<\mathbf{A}$ whenever: (i) $\mathbf{A}$ is finite (all $n\ge 2$); (ii) $\mathbf{A}$ is locally finite (all $n\ge 2$); (iii) in some admissible idempotent $k$-ary reduct ($k>1$, $k\equiv 1\pmod m$, $a^k\approx a$), every $\HH$-class meeting $\mathbf{B}$ has covering kernel $H_0$ that is either locally finite or locally solvable; (iv) $\mathbf{A}$ is an idempotent ternary semigroup ($n=3$, $a^3\approx a$, finite or infinite); or (v) $\mathbf{A}$ is an idempotent quaternary semigroup ($n=4$, $a^4\approx a$, finite or infinite). The only remaining open case is infinite $n$-ary semigroups where, for every admissible $k>1$ with $a^k\approx a$ (necessarily $k\ge 5$), some $\HH$-class meeting $\mathbf{B}$ has a covering kernel that is neither locally finite nor locally solvable.
 
-Appendix~\ref{app:verify} documents the supporting Lean~4.36.0 formalization of core abstract kernels (40 audited declarations in \texttt{AuditAxioms.lean}, all within $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$; 15 with no axioms), exact integer/tuple Python checks, and separate 50-digit \texttt{mpmath} numerical consistency checks. None of the proofs in this paper depend on scripts or Lean.
+Appendix~\ref{app:verify} documents the supporting Lean~4.36.0 formalization of core abstract kernels (40 audited declarations in \texttt{AuditAxioms.lean}, all within $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$; 15 with no axioms), integer/tuple Python checks, and separate 50-digit \texttt{mpmath} numerical consistency checks. None of the proofs rely on scripts or Lean.
 \end{abstract}
 
 \maketitle
@@ -74,7 +76,7 @@ Let $\mathbf{A}=(A,f)$ be an $n$-ary semigroup ($n\ge 2$), meaning that $f:A^n\t
 \[
 t(b_1,\dots,b_{i-1},a,b_{i+1},\dots,b_s)\in B \qquad (1\le i\le s).
 \]
-In an $n$-ary semigroup, every term $t$ has a well-defined word length $L\equiv 1\pmod{n-1}$, and idempotence of $t$ is equivalent to the identity $a^L\approx a$ on $\mathbf{A}$.
+In an $n$-ary semigroup, every term $t$ has a well-defined word length $\ell\equiv 1\pmod{n-1}$, and idempotence of $t$ is equivalent to the identity $a^\ell\approx a$ on $\mathbf{A}$. We call an $n$-ary semigroup $\mathbf{D}$ \emph{simple} if it has no proper nonempty two-sided ideal, equivalently, if for all $a,b\in D$ there exists a valid $n$-ary product in $\mathbf{D}$ containing $a$ that evaluates to $b$.
 
 \medskip
 \noindent\textbf{Ba\v{s}i\'c's Conjecture (\cite[Conjecture~3.1]{Basic2015}).}
@@ -86,58 +88,69 @@ In an $n$-ary semigroup, every term $t$ has a well-defined word length $L\equiv 
 \end{enumerate}}
 
 \medskip
-In~\cite{Basic2015}, Ba\v{s}i\'c proved that $\text{(2)}\Rightarrow\text{(3)}$ and $\text{(3)}\Rightarrow\text{(1)}$ hold unconditionally for all $n$-ary semigroups, resolved the conjecture for binary semigroups ($n=2$, \cite[Theorem~2.1]{Basic2015}), commutative $n$-ary semigroups (\cite[Theorem~3.2]{Basic2015}), the codimension-one case $|A\setminus B|=1$ (\cite[Theorem~3.3]{Basic2015}), and idempotent ternary semigroups ($n=3$, $a^3\approx a$, \cite[Theorem~3.4]{Basic2015}), and established an idempotent reduction (\cite[Proposition~3.5, p.~12]{Basic2015}). Note that in the proof of $\text{(2)}\Rightarrow\text{(3)}$ in~\cite{Basic2015}, the factorization $a_1\cdots a_i^{2k-1}\cdots a_n=(a_1\cdots a_i^{n-i+1})a_i^{2k-n-2}(a_i^i\cdots a_n)$ holds for every $k>1$ with $k\equiv 1\pmod{n-1}$, because $k\ge n$ gives $2k-n-2\ge n-2\ge 0$ (with the empty-word convention when $n=k=2$) and produces $2k-n\equiv 1\pmod{n-1}$ elements of $B$.
+In~\cite{Basic2015}, Ba\v{s}i\'c proved that $\text{(2)}\Rightarrow\text{(3)}$ and $\text{(3)}\Rightarrow\text{(1)}$ hold unconditionally for all $n$-ary semigroups (\cite[proof of Theorem~3.2, p.~5]{Basic2015}), resolved the conjecture for binary semigroups ($n=2$, \cite[Theorem~2.1]{Basic2015}), commutative $n$-ary semigroups (\cite[Theorem~3.2]{Basic2015}), the codimension-one case $|A\setminus B|=1$ (\cite[Theorem~3.3]{Basic2015}), and idempotent ternary semigroups ($n=3$, $a^3\approx a$, \cite[Theorem~3.4]{Basic2015}), and established an idempotent reduction (\cite[Proposition~3.5, p.~12]{Basic2015}). (In~\cite{Basic2015}, Theorems~2.1 and~3.2 tacitly exclude the degenerate equality $\mathbf{B}=\mathbf{A}$ with the unary projection term $t(x_1)=x_1$; see Proposition~\ref{prop:degen}.) In the proof of $\text{(2)}\Rightarrow\text{(3)}$ in~\cite{Basic2015}, the factorization $a_1\cdots a_i^{2k-1}\cdots a_n=(a_1\cdots a_i^{n-i+1})a_i^{2k-n-2}(a_i^i\cdots a_n)$ holds for every $k>1$ with $k\equiv 1\pmod{n-1}$, because $k\ge n$ gives $2k-n-2\ge n-2\ge 0$ (with the empty-word convention when $n=k=2$) and produces $2k-n\equiv 1\pmod{n-1}$ elements of $B$.
 
 \begin{theorem}[Main Theorem]\label{thm:main}
 Let $\mathbf{A}=(A,f)$ be an $n$-ary semigroup ($n\ge 2$) and let $\mathbf{B}$ be a nonempty subalgebra of $\mathbf{A}$.
 \begin{enumerate}[label=\textup{(\alph*)}]
-\item \textup{(Degenerate boundary.)} Without the hypothesis $\mathbf{B}<\mathbf{A}$, Conjecture~3.1 fails for every $n\ge 2$ on $(\mathbb{Z}_{>0},+_n)$ with $\mathbf{B}=\mathbf{A}$ via the unary idempotent term $t(x_1)=x_1$ (note that this example is both binary when $n=2$ and commutative for all $n\ge 2$). Conversely, if $\emptyset\neq\mathbf{B}<\mathbf{A}$ and $\mathbf{B}\trianglelefteq\mathbf{A}$, any absorbing term has length $k>1$, so~\cite[Proposition~3.5]{Basic2015} reduces $\text{(1)}\Rightarrow\text{(2)}$ to idempotent $k$-ary semigroups ($k>1$, $a^k\approx a$).
+\item \textup{(Degenerate boundary.)} Without the hypothesis $\mathbf{B}<\mathbf{A}$, Conjecture~3.1 fails for every $n\ge 2$ on $(\mathbb{Z}_{>0},+_n)$ with $\mathbf{B}=\mathbf{A}$ via the unary idempotent term $t(x_1)=x_1$ (this example is binary when $n=2$ and commutative for all $n\ge 2$). Conversely, if $\emptyset\neq\mathbf{B}<\mathbf{A}$ and $\mathbf{B}\trianglelefteq\mathbf{A}$, any absorbing term has length $\ell>1$, and for any integer $k>1$ with $k\equiv 1\pmod{n-1}$ and $a^k\approx a$ on $\mathbf{A}$, there exists an absorbing term of $\mathbf{B}\trianglelefteq\mathbf{A}$ of length $L\equiv 1\pmod{k-1}$, which defines an absorbing term in the idempotent $k$-ary reduct $\mathbf{A}_k=(A,f_k)$ (Proposition~\ref{prop:degen}).
 
-\item \textup{(Proper subalgebras: complete finite and broad infinite resolution.)} For every proper nonempty subalgebra $\emptyset\neq\mathbf{B}<\mathbf{A}$, conditions~\textup{(1)}, \textup{(2)}, and~\textup{(3)} of Ba\v{s}i\'c's Conjecture~3.1 are equivalent whenever any of the following holds (where, after passing to the idempotent $k$-ary reduct with $d=k-1$ when $n\ge 3$, $H_0$ denotes the grade-$0$ covering kernel of each $\HH$-class in Section~\ref{sec:hred}):
+\item \textup{(Proper subalgebras: finite, locally finite, locally solvable, idempotent ternary, and idempotent quaternary resolution.)} For every proper nonempty subalgebra $\emptyset\neq\mathbf{B}<\mathbf{A}$, conditions~\textup{(1)}, \textup{(2)}, and~\textup{(3)} of Ba\v{s}i\'c's Conjecture~3.1 are equivalent whenever any of the following holds:
 \begin{enumerate}[label=\textup{(\roman*)}]
 \item $n=2$ (all binary semigroups,~\cite[Theorem~2.1]{Basic2015});
-\item $\mathbf{A}$ is finite (for all $n\ge 2$ and all $k>1$);
-\item $H_0$ is locally finite in every $\HH$-class (for all $n\ge 2$ and all $k>1$);
-\item $H_0$ is locally solvable in every $\HH$-class (for all $n\ge 2$ and all $k>1$);
-\item $(n,k)=(3,3)$ (all idempotent ternary semigroups, finite or infinite, recovering~\cite[Theorem~3.4]{Basic2015});
-\item $(n,k)=(4,4)$ (all idempotent quaternary semigroups, finite or infinite).
+\item $\mathbf{A}$ is finite (for all $n\ge 2$);
+\item $\mathbf{A}$ is locally finite (for all $n\ge 2$);
+\item $n\ge 3$ and, for some admissible integer $k>1$ with $k\equiv 1\pmod{n-1}$ and $a^k\approx a$ on $\mathbf{A}$, every $\HH$-class meeting $\mathbf{B}$ in the idempotent $k$-ary reduct $\mathbf{A}_k$ has grade-$0$ covering kernel $H_0$ (Section~\ref{sec:hred}) that is either locally finite or locally solvable (different $\HH$-classes may satisfy different alternatives);
+\item $\mathbf{A}$ is an idempotent ternary semigroup ($n=3$ and $a^3\approx a$, finite or infinite; recovering~\cite[Theorem~3.4]{Basic2015});
+\item $\mathbf{A}$ is an idempotent quaternary semigroup ($n=4$ and $a^4\approx a$, finite or infinite).
 \end{enumerate}
 \end{enumerate}
 \end{theorem}
 
-All arguments in Theorem~\ref{thm:main}(b)(ii) through~(vi) are completely elementary and self-contained, requiring only basic semigroup theory, group theory, Sylow's theorem, and the Frattini argument. No classification of finite simple groups, Feit-Thompson theorem, Frobenius theorem, Kegel theorem, or algebraic-group theory is used.
+The new structural and group-theoretic arguments establishing Theorem~\ref{thm:main}(b)(ii) through~(vi) (beyond the cited implications $\text{(2)}\Rightarrow\text{(3)}$, $\text{(3)}\Rightarrow\text{(1)}$ of~\cite[proof of Theorem~3.2]{Basic2015} and the binary case~\cite[Theorem~2.1]{Basic2015}) are elementary and self-contained, using only basic semigroup theory, group theory, Sylow's theorem, and the Frattini argument. No classification of finite simple groups, Feit-Thompson theorem, Frobenius theorem, Kegel theorem, or algebraic-group theory is used.
 
 \section{Degenerate Boundary, Idempotent Reduction, and Graded Cover}\label{sec:prelim}
 
-\begin{proposition}[Degenerate boundary $\mathbf{B}=\mathbf{A}$]\label{prop:degen}
-Let $n\ge 2$. On the $n$-ary semigroup $\mathbf{A}=(\mathbb{Z}_{>0},+_n)$ with $f(a_1,\dots,a_n)=a_1+\cdots+a_n$, take $\mathbf{B}=\mathbf{A}$. Then $\mathbf{B}\trianglelefteq\mathbf{A}$ holds via the unary idempotent term $t(x_1)=x_1$ (length $k=1$), whereas conditions~\textup{(2)} and~\textup{(3)} of Conjecture~3.1 fail because $k\cdot 1=k\neq 1$ for every integer $k>1$.
-
-Conversely, if $\emptyset\neq\mathbf{B}<\mathbf{A}$ and $\mathbf{B}\trianglelefteq\mathbf{A}$ via an idempotent term $t$ of length $k$, then necessarily $k>1$, hence $k\ge n\ge 2$. By~\cite[Proposition~3.5]{Basic2015}, the $k$-ary reduct $\mathbf{A}'=(A,f')$ with $f'(x_1,\dots,x_k)=x_1\cdots x_k$ is an idempotent $k$-ary semigroup satisfying $\mathbf{B}\trianglelefteq\mathbf{A}'$ (via $t$), and proving $ab^{k-1},b^{k-1}a\in B$ for all $a\in A,b\in B$ implies $ab^{n-1}=(ab^{k-1})b^{n-1}\in B$ and $b^{n-1}a=b^{n-1}(b^{k-1}a)\in B$.
+\begin{proposition}[Degenerate boundary and witness-length adjustment]\label{prop:degen}
+Let $n\ge 2$.
+\begin{enumerate}[label=\textup{(\arabic*)}]
+\item On the $n$-ary semigroup $\mathbf{A}=(\mathbb{Z}_{>0},+_n)$ with $f(a_1,\dots,a_n)=a_1+\cdots+a_n$, take $\mathbf{B}=\mathbf{A}$. Then $\mathbf{B}\trianglelefteq\mathbf{A}$ holds via the unary idempotent term $t(x_1)=x_1$ (length $1$), whereas conditions~\textup{(2)} and~\textup{(3)} of Conjecture~3.1 fail because $k\cdot 1=k\neq 1$ for every integer $k>1$.
+\item Suppose $\emptyset\neq\mathbf{B}<\mathbf{A}$ and $\mathbf{B}\trianglelefteq\mathbf{A}$ via an idempotent term $t(x_1,\dots,x_s)$ of length $\ell$. Then $\ell>1$, hence $\ell\ge n\ge 2$ and $a^\ell\approx a$ on $\mathbf{A}$.
+\item Let $k>1$ be any integer with $k\equiv 1\pmod{n-1}$ such that $a^k\approx a$ on $\mathbf{A}$ (for example, $k=\ell$, or $k=n$ if $\mathbf{A}$ is already idempotent). Define the idempotent $k$-ary reduct $\mathbf{A}_k=(A,f_k)$ by $f_k(x_1,\dots,x_k)=x_1\cdots x_k$. Then:
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item $\mathbf{B}$ is absorbed by $\mathbf{A}_k$ via an idempotent term $t'$ of $\mathbf{A}_k$ of admissible length $L\equiv 1\pmod{k-1}$ (specifically, if $k=n$ take $t':=t$ with $L=\ell$; for general $k>1$, replace a single variable occurrence $x$ in $t$ by $x^\ell$ and repeat $k-2$ times, giving $L=\ell+(k-2)(\ell-1)=1+(k-1)(\ell-1)\equiv 1\pmod{k-1}$);
+\item if $ab^{k-1}\in B$ and $b^{k-1}a\in B$ for all $a\in A,b\in B$, then $ab^{n-1}\in B$ and $b^{n-1}a\in B$ for all $a\in A,b\in B$ (because $b^k=b$ and $n\ge 2$ yield $ab^{n-1}\approx ab^{k+n-2}=(ab^{k-1})b^{n-1}\in B$ and $b^{n-1}a\approx b^{k+n-2}a=b^{n-1}(b^{k-1}a)\in B$, matching~\cite[Proposition~3.5]{Basic2015}).
+\end{enumerate}
+\end{enumerate}
 \end{proposition}
 
 \begin{proof}
-For $\mathbf{B}=\mathbf{A}$, the unary term $t(x_1)=x_1$ satisfies $t(a)=a\in A=B$ for all $a\in A$, giving $\mathbf{B}\trianglelefteq\mathbf{A}$. In $(\mathbb{Z}_{>0},+_n)$, any valid $n$-ary power $a^k$ equals $ka$, so $k\cdot 1=k\neq 1$ for all $k>1$, refuting~(2) and~(3). If $\emptyset\neq\mathbf{B}<\mathbf{A}$, pick $a\in A\setminus B$; then any absorbing term $t$ cannot have length $1$ (else $t(x_1)=x_1$ and $a=t(a)\in B$), so $k>1$. Since $k\equiv 1\pmod{n-1}$, we have $k\ge n\ge 2$, and the final implications follow from $a^k\approx a$.
+\emph{(1)} The unary term $t(x_1)=x_1$ satisfies $t(a)=a\in A=B$ for all $a\in A$, giving $\mathbf{B}\trianglelefteq\mathbf{A}$. In $(\mathbb{Z}_{>0},+_n)$, any valid $n$-ary power $a^k$ equals $ka$, so $k\cdot 1=k\neq 1$ for every $k>1$.
+
+\emph{(2)} Pick $a\in A\setminus B$. If $\ell=1$, then $t(x_1)=x_1$ forces $a=t(a)\in B$, a contradiction. Thus $\ell>1$, and since $\ell\equiv 1\pmod{n-1}$, $\ell\ge n\ge 2$. Idempotence of $t$ yields $a^\ell\approx a$.
+
+\emph{(3)} Associativity and idempotence of $f_k$ follow from $n$-ary associativity and $a^k\approx a$. For~(a), replacing a single letter occurrence $x$ in $t$ by $x^\ell$ defines the exact same term operation on $A^s$ (since $a^\ell\approx a$ on $\mathbf{A}$), hence preserves absorption while increasing the word length by $\ell-1$. Repeating $k-2\ge 0$ times yields an equivalent term $t'$ of length $L=\ell+(k-2)(\ell-1)=1+(k-1)(\ell-1)\equiv 1\pmod{k-1}$, which is therefore a valid absorbing term of $\mathbf{A}_k$. Part~(b) follows directly from the displayed equalities.
 \end{proof}
 
-Fix an $n$-ary semigroup $\mathbf{A}=(A,f)$ ($n\ge 2$) and set $m:=n-1\ge 1$. Generalizing Post's covering group construction for polyadic groups~\cite{Post1940}, let $F^+(\mathbf{A})$ be the free semigroup on $A$, graded over $\mathbb{Z}/m\mathbb{Z}$ by word length modulo $m$, and let $\sim$ be the congruence on $F^+(\mathbf{A})$ generated by all relations
+Fix an $n$-ary semigroup $\mathbf{A}=(A,f)$ ($n\ge 2$) and set $m:=n-1\ge 1$. Generalizing Post's covering group construction for polyadic groups~\cite{Post1940} (see also the free covering semigroup construction of Dudek and Mukhin~\cite{DudekMukhin2014}), let $F^+(\mathbf{A})$ be the free semigroup on $A$, graded over $\mathbb{Z}/m\mathbb{Z}$ by word length modulo $m$, and let $\sim$ be the congruence on $F^+(\mathbf{A})$ generated by all relations
 \[
 a_1a_2\cdots a_n \sim f(a_1,\dots,a_n) \qquad (a_1,\dots,a_n\in A).
 \]
-Since $n\equiv 1\pmod m$, the congruence $\sim$ preserves the grading, so $S^+:=F^+(\mathbf{A})/{\sim}=\bigsqcup_{i=0}^{m-1} S_i^+$ satisfies $S_i^+S_j^+\subseteq S_{i+j\bmod m}^+$. Adjoining a formal identity $1$ of grade $0$ produces a $\mathbb{Z}/m\mathbb{Z}$-graded monoid $S=\bigsqcup_{i=0}^{m-1} S_i$ with $S_0=S_0^+\sqcup\{1\}$ and $S_i=S_i^+$ for $i\in\{1,\dots,m-1\}$.
+Since $n\equiv 1\pmod m$, $\sim$ preserves the grading, so $S^+:=F^+(\mathbf{A})/{\sim}=\bigsqcup_{i=0}^{m-1} S_i^+$ satisfies $S_i^+S_j^+\subseteq S_{i+j\bmod m}^+$. Adjoining a fresh formal identity $1$ of grade $0$ produces a $\mathbb{Z}/m\mathbb{Z}$-graded monoid $S=\bigsqcup_{i=0}^{m-1} S_i$ with $S_0=S_0^+\sqcup\{1\}$ and $S_i=S_i^+$ for $i\in\{1,\dots,m-1\}$.
 
 \begin{lemma}[Graded cover embedding]\label{lem:post}
-The canonical map $\iota:A\to S_1^+$ sending $a$ to its $\sim$-class is a bijection satisfying $\iota(f(a_1,\dots,a_n))=\iota(a_1)\cdots\iota(a_n)$ in $S$. In particular, if $a^{d+1}\approx a$ holds in $\mathbf{A}$ with $d=rm$ ($r\ge 1$), then $\iota(a)^{d+1}=\iota(a)$ in $S$ for all $a\in A$. When $n\ge 3$ (so $m\ge 2$), we have $S_1=S_1^+$, and $\iota$ identifies $\mathbf{A}$ with $(S_1,f)$.
+The canonical map $\iota:A\to S_1^+$ sending $a$ to its $\sim$-class is a bijection satisfying $\iota(f(a_1,\dots,a_n))=\iota(a_1)\cdots\iota(a_n)$ in $S$. In particular, if $a^{d+1}\approx a$ holds in $\mathbf{A}$ with $d=rm$ ($r\ge 1$), then $\iota(a)^{d+1}=\iota(a)$ in $S$ for all $a\in A$. When $n\ge 3$ (so $m\ge 2$), $S_1=S_1^+$ and $\iota$ identifies $\mathbf{A}$ with $(S_1,f)$.
 \end{lemma}
 
 \begin{proof}
-Every word in $F^+(\mathbf{A})$ of length $\equiv 1\pmod m$ reduces under the defining relations to a single generator in $A$, so $\iota$ is surjective onto $S_1^+$. For injectivity, let $\mathrm{eval}$ denote evaluation in $\mathbf{A}$ on words of length $\equiv 1\pmod m$; by $n$-ary associativity, $\mathrm{eval}$ is invariant under replacing any contiguous subword $a_1\cdots a_n$ by $f(a_1,\dots,a_n)$. For words $u,v\in F^+(\mathbf{A})$, write $u\approx_0 v$ if $\mathrm{grade}(u)=\mathrm{grade}(v)$ and $\mathrm{eval}(xuy)=\mathrm{eval}(xvy)$ for all $x,y\in F^+(\mathbf{A})\cup\{\varepsilon\}$ with $\mathrm{grade}(x)+\mathrm{grade}(u)+\mathrm{grade}(y)\equiv 1\pmod m$. Then $\approx_0$ is a congruence on $F^+(\mathbf{A})$ containing $\sim$. If $\iota(a)=\iota(b)$, then $a\approx_0 b$, and taking $x=y=\varepsilon$ yields $a=\mathrm{eval}(a)=\mathrm{eval}(b)=b$. The remaining statements are immediate. (Note that when $n=2$, $m=1$ gives $S_1=S_0=S_1^+\sqcup\{1\}\neq S_1^+$; keeping $S_1^+$ avoids any confusion.)
+Every word in $F^+(\mathbf{A})$ of length $\equiv 1\pmod m$ reduces under the defining relations to a single generator in $A$, so $\iota$ is surjective onto $S_1^+$. For injectivity, let $\mathrm{eval}$ denote evaluation in $\mathbf{A}$ on words of length $\equiv 1\pmod m$; by $n$-ary associativity, $\mathrm{eval}$ is invariant under replacing any contiguous subword $a_1\cdots a_n$ by $f(a_1,\dots,a_n)$. For $u,v\in F^+(\mathbf{A})$, write $u\approx_0 v$ if $\mathrm{grade}(u)=\mathrm{grade}(v)$ and $\mathrm{eval}(xuy)=\mathrm{eval}(xvy)$ for all $x,y\in F^+(\mathbf{A})\cup\{\varepsilon\}$ with $\mathrm{grade}(x)+\mathrm{grade}(u)+\mathrm{grade}(y)\equiv 1\pmod m$. Then $\approx_0$ is a congruence on $F^+(\mathbf{A})$ containing $\sim$. If $\iota(a)=\iota(b)$, then $a\approx_0 b$, and taking $x=y=\varepsilon$ yields $a=\mathrm{eval}(a)=\mathrm{eval}(b)=b$. (When $n=2$, $m=1$ gives $S_1=S_0=S_1^+\sqcup\{1\}\neq S_1^+$; keeping $S_1^+$ avoids any confusion.)
 \end{proof}
 
-We identify $A$ with $S_1^+$. Throughout Section~\ref{sec:louvre}, we work with the graded cover $S=\bigsqcup_{i=0}^{m-1} S_i$ of an $n$-ary semigroup $\mathbf{A}$ satisfying $a^{d+1}\approx a$ for all $a\in A$, where $m=n-1\ge 1$, $r\ge 1$, and $d=rm\ge m\ge 1$. Note that we do \emph{not} assume $u^{d+1}=u$ for $u\in S_0$. For any $x\in S_1^+$, we write $e_x:=x^d\in S_0$, and for any $z\in e_xSe_x$ we adopt the local-power convention $z^0:=e_x$ inside the corner monoid $e_xSe_x$.
+We identify $A$ with $S_1^+$. Throughout Section~\ref{sec:louvre}, we work with the graded cover $S=\bigsqcup_{i=0}^{m-1} S_i$ of an $n$-ary semigroup $\mathbf{A}$ satisfying $a^{d+1}\approx a$ for all $a\in A$, where $m=n-1\ge 1$, $r\ge 1$, and $d=rm\ge m\ge 1$. We do \emph{not} assume $u^{d+1}=u$ for $u\in S_0$. For $x\in S_1^+$, write $e_x:=x^d\in S_0^+$, and for $z\in e_xSe_x$ adopt the local-power convention $z^0:=e_x$ inside the corner monoid $e_xSe_x$.
 
 \section{Graded-Cover Clifford Semilattice Decomposition}\label{sec:louvre}
 
-Define Green's preorders on $S$ by: $x\le_\J y$ iff $x=uyv$ for some $u,v\in S$; $x\le_\RR y$ iff $x=yv$ for some $v\in S$; and $x\le_\LL y$ iff $x=uy$ for some $u\in S$. Write $\J$, $\RR$, $\LL$ for the associated equivalence relations, and $\HH:=\RR\cap\LL$. Since $1\in S$, these are reflexive and transitive. Note that for $a,b\in S_1^+$, we have $a^d\in S_0^+$ and $ab^d\in S_1^+$.
+Define Green's preorders on $S$ by: $x\le_\J y$ iff $x=uyv$ for some $u,v\in S$; $x\le_\RR y$ iff $x=yv$ for some $v\in S$; and $x\le_\LL y$ iff $x=uy$ for some $u\in S$. Write $\J$, $\RR$, $\LL$ for the associated equivalence relations, and $\HH:=\RR\cap\LL$. Since $1\in S$, these are reflexive and transitive. Note that for $a,b\in S_1^+$, $a^d\in S_0^+$ and $ab^d\in S_1^+$. (For related semilattice decompositions of simple and regular $n$-ary semigroups, see~\cite{Daengsaen2023}.)
 
 \begin{theorem}[Graded-Cover Clifford Semilattice Decomposition]\label{thm:louvre}
 Let $S=\bigsqcup_{i=0}^{m-1} S_i$ be the graded cover of an $n$-ary semigroup $\mathbf{A}=(S_1^+,f)$ satisfying $a^{d+1}=a$ for all $a\in S_1^+$, with $m=n-1\ge 1$, $r\ge 1$, and $d=rm$ (finite or infinite). Then:
@@ -166,7 +179,7 @@ Let $S=\bigsqcup_{i=0}^{m-1} S_i$ be the graded cover of an $n$-ary semigroup $\
 a^dub^d = a^{d-1}((au)b^d) \le_\J (au)b^d \mathrel{\J} b^d(au) = (b^da)u \le_\J b^da \mathrel{\J} ab^d.
 \]
 
-\emph{(4)} Write $c=xa^{d+1}y=xa^dy'$ ($y'=ay$) and $c=zb^{d+1}w=z'b^dw$ ($z'=zb$). Because $\mathrm{grade}(c)\equiv 1\pmod m$, as $t$ runs over $\{0,1,\dots,m-1\}$ the residue $\mathrm{grade}(y')+t+\mathrm{grade}(z')\pmod m$ hits every class. Choose $t\in\{0,\dots,m-1\}$ so that $u:=y'c^tz'\in S_0$. Since $d=rm\ge m$, we have $d-1-t\ge 0$. Then
+\emph{(4)} Write $c=xa^{d+1}y=xa^dy'$ ($y'=ay$) and $c=zb^{d+1}w=z'b^dw$ ($z'=zb$). Because $\mathrm{grade}(c)\equiv 1\pmod m$, as $t$ runs over $\{0,1,\dots,m-1\}$ the residue $\mathrm{grade}(y')+t+\mathrm{grade}(z')\pmod m$ hits every class. Choose $t\in\{0,\dots,m-1\}$ so that $u:=y'c^tz'\in S_0$. Since $d=rm\ge m$, $d-1-t\ge 0$. Then
 \[
 c = c^{d+1} = (xa^dy')c^t(z'b^dw)c^{d-1-t} = x(a^dub^d)(wc^{d-1-t}) \le_\J a^dub^d \le_\J ab^d
 \]
@@ -174,76 +187,67 @@ by~(3).
 
 \emph{(5)} Since $d\ge 1$, $ab^d\le_\J a$ and $ab^d\le_\J b$; together with~(4), $[a]\wedge[b]:=[ab^d]$ is the greatest lower bound in $(S_1^+/{\J},\le_\J)$, hence commutative, idempotent, and associative. Similarly $ab^m\le_\J a,b$ yields $ab^m\le_\J ab^d$ by~(4), while $ab^d=(ab^m)b^{d-m}\le_\J ab^m$ since $d\ge m$; hence $ab^m\mathrel{\J} ab^d$. Also $ba=b(b^da)\le_\J b^da\mathrel{\J} ab^d$.
 
-For~(5a), we induct on $q\ge 1$. The case $q=1$ is the hypothesis. For $q\ge 2$, set $b':=a_{q-1}a_q^d\in S_1^+$. By~(4), $c\le_\J b'$. Applying the induction hypothesis to the $q-1$ elements $a_1,\dots,a_{q-2},b'\in S_1^+$ yields
+For~(5a), we induct on $q\ge 1$. The case $q=1$ is the hypothesis. For $q\ge 2$, set $b':=a_{q-1}a_q^d\in S_1^+$. By~(4), $c\le_\J b'$. Applying the induction hypothesis to $a_1,\dots,a_{q-2},b'\in S_1^+$ gives
 \[
 c \le_\J a_1\cdots a_{q-2}b' = (a_1\cdots a_{q-1}a_q)a_q^{d-1} \le_\J a_1\cdots a_q.
 \]
-For $q=n$, $a_1\cdots a_n\in S_1^+$ satisfies $a_1\cdots a_n\le_\J a_i$ for all $i$, so repeated application of~(4) gives $[a_1\cdots a_n]\le_\J [a_1]\wedge\cdots\wedge[a_n]$.
+For $q=n$, let $w\in S_1^+$ represent $[a_1]\wedge\cdots\wedge[a_n]$. Then $w\le_\J a_i$ for all $i$, so~(5a) gives $w\le_\J a_1\cdots a_n$. Conversely, $a_1\cdots a_n\in S_1^+$ satisfies $a_1\cdots a_n\le_\J a_i$ for all $i$, so by the greatest-lower-bound property of the meet, $a_1\cdots a_n\le_\J w$. Thus $[a_1\cdots a_n]=[a_1]\wedge\cdots\wedge[a_n]$.
 
-For~(5b), we first establish bicyclic exclusion inside $e_xSe_x$: for any $x\in S_1^+$ and any $p',q'\in e_xSe_x$ with $p'q'=e_x$, we have $q'p'=e_x$. Indeed, choose $t\in\{0,\dots,m-1\}$ such that $p'':=x^tp'\in S_1^+$, and set $q'':=q'x^{d-t}$ (note $d-t\ge rm-(m-1)=(r-1)m+1\ge 1$). Since $e_xx=x$, $e_xp'=p'$, $p'e_x=p'$, $e_xq'=q'$, and $q'e_x=q'$, we have $e_xp''=p''e_x=p''$, $e_xq''=q''e_x=q''$, and
+For~(5b), we first establish bicyclic exclusion inside $e_xSe_x$: for any $x\in S_1^+$ and any $p',q'\in e_xSe_x$ with $p'q'=e_x$, we have $q'p'=e_x$. Indeed, choose $t\in\{0,\dots,m-1\}$ such that $p'':=x^tp'\in S_1^+$ (when $m=1$, corner membership ensures $p'$ is represented by a positive word, so $p'\in S_1^+$ even if $t=0$), and set $q'':=q'x^{d-t}$ (note $d-t\ge rm-(m-1)=(r-1)m+1\ge 1$). Since $e_xx=x$, $e_xp'=p'=p'e_x$, and $e_xq'=q'=q'e_x$, we have $e_xp''=p''e_x=p''$, $e_xq''=q''e_x=q''$, and
 \[
 p''q'' = x^t(p'q')x^{d-t} = x^te_xx^{d-t} = x^d = e_x.
 \]
-Because $p''\in S_1^+$, we have $(p'')^{d+1}=p''$; multiplying on the right by $q''$ gives $(p'')^d=(p'')^{d+1}q''=p''q''=e_x$. Using the local-power convention $(p'')^0:=e_x$ when $d=1$, we have $q''=e_xq''=(p'')^dq''=(p'')^{d-1}(p''q'')=(p'')^{d-1}e_x=(p'')^{d-1}$, so $q''p''=(p'')^d=e_x$. On the other hand, $q''p''=q'x^dp'=q'e_xp'=q'p'$, giving $q'p'=e_x$.
+Because $p''\in S_1^+$, $(p'')^{d+1}=p''$; multiplying on the right by $q''$ gives $(p'')^d=(p'')^{d+1}q''=p''q''=e_x$. With the local-power convention $(p'')^0:=e_x$ when $d=1$, we have $q''=e_xq''=(p'')^dq''=(p'')^{d-1}(p''q'')=(p'')^{d-1}e_x=(p'')^{d-1}$, so $q''p''=(p'')^d=e_x$. On the other hand, $q''p''=q'x^dp'=q'e_xp'=q'p'$, giving $q'p'=e_x$.
 
-We now prove $c\le_\RR ca_1\cdots a_q$ by induction on $q\ge 1$ (the $\LL$-assertion is dual). For the base case $q=1$, set $z:=ca_1^d\in S_1^+$. Then $e_cz=e_cca_1^d=z$, and by~(4), $z\mathrel{\J} c$. By~(2) applied to $e_c\in S_0$ and $z\in S_1^+$, we have $ze_c\mathrel{\J} e_cz=z\mathrel{\J} c$. Since $c\le_\J ze_c$, write $c=u_0(ze_c)v_0$ ($u_0,v_0\in S$), and set $u:=e_cu_0$ and $v:=v_0e_c$, so $c=u(ze_c)v$. Define
+We now prove $c\le_\RR ca_1\cdots a_q$ by induction on $q\ge 1$ (the $\LL$-assertion is dual). For $q=1$, set $z:=ca_1^d\in S_1^+$. Then $e_cz=z$, and by~(4), $z\mathrel{\J} c$. By~(2) applied to $e_c\in S_0$ and $z\in S_1^+$, $ze_c\mathrel{\J} e_cz=z\mathrel{\J} c$. Since $c\le_\J ze_c$, write $c=u_0(ze_c)v_0$ ($u_0,v_0\in S$), and set $u:=e_cu_0$, $v:=v_0e_c$, so $c=u(ze_c)v$. Define
 \[
 p' := e_cc^{d-1}uze_c \qquad\text{and}\qquad q' := (ze_c)^dv.
 \]
-Then $e_cp'=p'=p'e_c$ (so $p'\in e_cSe_c$), and since $e_c(ze_c)=ze_c$ and $ve_c=v$, we have $e_cq'=q'=q'e_c$ (so $q'\in e_cSe_c$). Because $ze_c\in S_1^+$, $(ze_c)^{d+1}=ze_c$ and $((ze_c)^d)^2=(ze_c)^d$ by~(1), giving $p'(ze_c)^d=p'$ and $(ze_c)^dq'=q'$. Therefore
+Then $e_cp'=p'=p'e_c$ and $e_cq'=q'=q'e_c$ (using $e_c(ze_c)=ze_c$ and $ve_c=v$), so $p',q'\in e_cSe_c$. Because $ze_c\in S_1^+$, $(ze_c)^{d+1}=ze_c$ and $((ze_c)^d)^2=(ze_c)^d$ by~(1), giving $p'(ze_c)^d=p'$ and $(ze_c)^dq'=q'$. Therefore
 \[
 p'q' = p'(ze_c)^dv = e_cc^{d-1}u(ze_c)v = e_cc^{d-1}c = c^d = e_c.
 \]
-By bicyclic exclusion, $q'p'=e_c$, whence $(ze_c)^d=(ze_c)^de_c=(ze_c)^dq'p'=q'p'=e_c$. Thus $e_c=(ze_c)^d=z\cdot e_c(ze_c)^{d-1}\in zS$, so $c=e_cc\in zS=ca_1^dS=(ca_1)a_1^{d-1}S\subseteq ca_1S$, proving $c\le_\RR ca_1$. For the inductive step $q\ge 2$, set $b':=a_{q-1}a_q^d\in S_1^+$; by~(4), $c\le_\J b'$, so the induction hypothesis on $(a_1,\dots,a_{q-2},b')$ gives
+By bicyclic exclusion, $q'p'=e_c$, whence $(ze_c)^d=(ze_c)^de_c=(ze_c)^dq'p'=q'p'=e_c$. Thus $e_c=(ze_c)^d=z\cdot e_c(ze_c)^{d-1}\in zS$, so $c=e_cc\in zS=ca_1^dS=(ca_1)a_1^{d-1}S\subseteq ca_1S$, proving $c\le_\RR ca_1$. For $q\ge 2$, set $b':=a_{q-1}a_q^d\in S_1^+$; by~(4), $c\le_\J b'$, so the induction hypothesis on $(a_1,\dots,a_{q-2},b')$ gives
 \[
 c \le_\RR ca_1\cdots a_{q-2}b' = (ca_1\cdots a_q)a_q^{d-1} \le_\RR ca_1\cdots a_q.
 \]
 
 \emph{(6)} By~(5a), $D$ is closed under $f$. Given $a,b\in D$, write $b=uav$ ($u,v\in S$), and replace $u,v$ by $e_bu,ve_b$ so that $b=e_buave_b$. Choose $s,t'\in\{0,\dots,m-1\}$ such that $p:=e_bua^s\in S_1^+$ and $q:=a^{t'}ve_b\in S_1^+$. Pick $\ell\ge 2$ large enough that $c:=\ell d+1-s-t'\ge 1$. Then $b=e_bua^{\ell d+1}ve_b=pa^cq$. Since $b\le_\J p\le_\J e_b\mathrel{\J} b$ and $b\le_\J q\le_\J e_b\mathrel{\J} b$, we have $p,q\in D$. Moreover, $\mathrm{grade}(u)+\mathrm{grade}(v)\equiv 0\pmod m$ implies $s+t'\equiv 2\pmod m$, so $c\equiv -1\pmod m$ and $1+c+1\equiv 1\pmod m$. Thus $pa^cq$ is a valid $n$-ary product in $D$ containing $a$, so $D$ is simple.
 
-\emph{(7)} Let $z\in H_x$. Since $e_xz=z=ze_x$ and $x\le_\J z$, write $x=u_0zv_0$ ($u_0,v_0\in S$), and set $u:=e_xu_0$, $v:=v_0e_x$, so $x=uzv$. Put $p_1:=e_xx^{d-1}uz$ and $q_1:=z^dv$. Then $p_1,q_1\in e_xSe_x$ (using $e_xz=z=ze_x$), $z^dq_1=q_1$ (by~(1)), and $p_1q_1=e_xx^{d-1}uz^{d+1}v=e_xx^{d-1}x=e_x$. By bicyclic exclusion, $q_1p_1=e_x$, so $z^d=z^de_x=z^dq_1p_1=q_1p_1=e_x$. Setting $z^{-1}:=e_xz^{d-1}\in e_xSe_x$ (with $z^0:=e_x$ when $d=1$), we have $zz^{-1}=z^{-1}z=e_xz^d=e_x$, so $z$ is a unit of $e_xSe_x$. In particular $e_x=z^d\in zS\cap Sz$, giving $x=e_xx\in zS\cap Sz$, while $z=e_xz=ze_x\in xS\cap Sx$, so $z\mathrel{\HH} x$. Conversely, if $z\in S_1^+$ satisfies $z\mathrel{\HH} x$, then $z=xu=vx$ for some $u,v\in S$, giving $e_xz=z=ze_x$ and $z\mathrel{\J} x$, so $z\in H_x$.
+\emph{(7)} Let $z\in H_x$. Since $e_xz=z=ze_x$ and $x\le_\J z$, write $x=u_0zv_0$ ($u_0,v_0\in S$), and set $u:=e_xu_0$, $v:=v_0e_x$, so $x=uzv$. Put $p_1:=e_xx^{d-1}uz$ and $q_1:=z^dv$. Then $p_1,q_1\in e_xSe_x$, $z^dq_1=q_1$ (by~(1)), and $p_1q_1=e_xx^{d-1}uz^{d+1}v=e_xx^{d-1}x=e_x$. By bicyclic exclusion, $q_1p_1=e_x$, so $z^d=z^de_x=z^dq_1p_1=q_1p_1=e_x$. Setting $z^{-1}:=e_xz^{d-1}\in e_xSe_x$ (with $z^0:=e_x$ when $d=1$), we have $zz^{-1}=z^{-1}z=e_xz^d=e_x$, so $z$ is a unit of $e_xSe_x$. In particular $e_x=z^d\in zS\cap Sz$, giving $x=e_xx\in zS\cap Sz$, while $z=e_xz=ze_x\in xS\cap Sx$, so $z\mathrel{\HH} x$. Conversely, if $z\in S_1^+$ satisfies $z\mathrel{\HH} x$, then $z=xu=vx$ for some $u,v\in S$, giving $e_xz=z=ze_x$ and $z\mathrel{\J} x$, so $z\in H_x$.
 
-Closure of $H_x$ under $f$ follows from~(5b): for $z_1,\dots,z_n\in H_x$, $z_1\cdots z_n\mathrel{\RR} z_1\mathrel{\RR} x$ and $z_1\cdots z_n\mathrel{\LL} z_n\mathrel{\LL} x$. Finally, to show that $(H_x,f)$ is an $n$-ary group, we verify unique solvability in every argument position: given $1\le i\le n$ and $a_1,\dots,a_{i-1},a_{i+1},\dots,a_n,y\in H_x$, since every element of $H_x$ is a unit of $e_xSe_x$, the equation $a_1\cdots a_{i-1}za_{i+1}\cdots a_n=y$ has a unique solution in $e_xSe_x$, namely
+Closure of $H_x$ under $f$ follows from~(5b). Given $1\le i\le n$ and $a_1,\dots,a_{i-1},a_{i+1},\dots,a_n,y\in H_x$, the equation $a_1\cdots a_{i-1}za_{i+1}\cdots a_n=y$ has the unique solution in $e_xSe_x$ given by
 \[
 z := a_{i-1}^{-1}\cdots a_1^{-1}\,y\,a_n^{-1}\cdots a_{i+1}^{-1}
 \]
-(where empty products equal $e_x$). Since $\mathrm{grade}(a_j^{-1})\equiv d-1\equiv -1\pmod m$, this element $z$ has grade $1-(n-1)\equiv 1\pmod m$ and contains $y\in S_1^+$ as a factor (so $z\in S_1^+$ even when $m=1$), satisfies $e_xz=z=ze_x$ (as $z\in e_xSe_x$), and satisfies $y\le_\J z\le_\J y\mathrel{\J} x$ (so $z\mathrel{\J} x$). Hence $z\in H_x$, proving that $(H_x,f)$ is an $n$-ary group.
+(empty products equal $e_x$). Since $\mathrm{grade}(a_j^{-1})\equiv d-1\equiv -1\pmod m$, $z$ has grade $1-(n-1)\equiv 1\pmod m$ and contains $y\in S_1^+$ as a factor (so $z\in S_1^+$ even when $m=1$), lies in $e_xSe_x$, and satisfies $y\le_\J z\le_\J y\mathrel{\J} x$, so $z\in H_x$. Hence $(H_x,f)$ is an $n$-ary group.
 \end{proof}
 
 \section{Reduction to \texorpdfstring{$\HH$}{H}-Classes and Solvable-Subgroup Absorption}\label{sec:hred}
 
-To avoid any degeneracy with $n=2$ (which is already settled by~\cite[Theorem~2.1]{Basic2015}), assume $n\ge 3$ and pass via Proposition~\ref{prop:degen} to an idempotent $k$-ary reduct $\mathbf{A}=(A,f)$ with $k\ge n\ge 3$. Put $d:=k-1\ge 2$. In the graded cover $S=\bigsqcup_{i=0}^{d-1} S_i$ of $\mathbf{A}$ (with grading modulo $d$, so $r=1$ in Theorem~\ref{thm:louvre}), we have $S_1=S_1^+\cong\mathbf{A}$ and $a^{d+1}=a$ for all $a\in S_1$.
+To avoid any degeneracy with $n=2$ (settled by~\cite[Theorem~2.1]{Basic2015}), assume $n\ge 3$ and fix an integer $k\ge 3$ with $k\equiv 1\pmod{n-1}$ such that $a^k\approx a$ on $\mathbf{A}$. Pass via Proposition~\ref{prop:degen}(3) to the idempotent $k$-ary reduct $\mathbf{A}_k=(A,f_k)$, and put $d:=k-1\ge 2$. In the graded cover $S=\bigsqcup_{i=0}^{d-1} S_i$ of $\mathbf{A}_k$ (grading modulo $d$, so $r=1$ in Theorem~\ref{thm:louvre}), we have $S_1=S_1^+\cong\mathbf{A}_k$ and $a^{d+1}=a$ for all $a\in S_1$.
 
-Recall that an $n$-ary (or $k$-ary) group $H$ is called \emph{algebraically absorption-free} if the only nonempty subalgebra $\mathbf{C}\leqslant H$ satisfying $\mathbf{C}\trianglelefteq H$ (via an idempotent term of \emph{any} admissible length $L=1+hd$, $h\ge 1$) is $\mathbf{C}=H$.
+A $k$-ary group $H$ is \emph{algebraically absorption-free} if the only nonempty subalgebra $\mathbf{C}\leqslant H$ satisfying $\mathbf{C}\trianglelefteq H$ (via an idempotent term of any admissible length $L=1+hd$, $h\ge 1$) is $\mathbf{C}=H$.
 
 \begin{theorem}[Reduction to $\HH$-Classes]\label{thm:hred}
-Let $\mathbf{A}=(A,f)$ be an idempotent $k$-ary semigroup ($k=d+1\ge 3$, $a^{d+1}\approx a$), and let $\emptyset\neq\mathbf{B}<\mathbf{A}$ with $\mathbf{B}\trianglelefteq\mathbf{A}$. Suppose every $\HH$-class $H_x$ of $S_1\cong\mathbf{A}$ is algebraically absorption-free. Then $ab^d\in B$ and $b^da\in B$ for all $a\in A$ and $b\in B$.
+Let $\mathbf{A}_k=(A,f_k)$ be an idempotent $k$-ary semigroup ($k=d+1\ge 3$, $a^{d+1}\approx a$), and let $\emptyset\neq\mathbf{B}<\mathbf{A}_k$ with $\mathbf{B}\trianglelefteq\mathbf{A}_k$. Suppose every $\HH$-class $H_x$ of $S_1\cong\mathbf{A}_k$ that meets $\mathbf{B}$ is algebraically absorption-free. Then $ab^d\in B$ and $b^da\in B$ for all $a\in A$ and $b\in B$.
 \end{theorem}
 
 \begin{proof}
-Let $t(x_1,\dots,x_s)$ be an absorbing term for $\mathbf{B}\trianglelefteq\mathbf{A}$ of any admissible length $L=1+hd$ ($h\ge 1$). Given $a\in A$ and $b\in B$, set $c:=ab^d\in S_1$ and write $D_c$ for the $\J$-class of $c$. Let $x_1$ be the leftmost variable of $t$ and $x_j$ the rightmost variable of $t$ (possibly $x_1=x_j$). Define
+Let $t(x_1,\dots,x_s)$ be an absorbing term for $\mathbf{B}\trianglelefteq\mathbf{A}_k$ of any admissible length $L=1+hd$ ($h\ge 1$). Given $a\in A$ and $b\in B$, set $c:=ab^d\in S_1$ and write $D_c$ for the $\J$-class of $c$. Let $x_1$ be the leftmost variable of $t$ and $x_j$ the rightmost variable of $t$ (possibly $x_1=x_j$). Define
 \[
 w_L := t(c,b,\dots,b) \qquad\text{and}\qquad w_R := t(b,\dots,b,c,b,\dots,b),
 \]
-with $c$ in the $x_1$-slot for $w_L$ and in the $x_j$-slot for $w_R$. Since $b\in B$ and $t$ absorbs $\mathbf{B}$, both $w_L$ and $w_R$ lie in $B$. Since $c\le_\J b$ and every letter of $w_L$ and $w_R$ belongs to $\{c,b\}$, Theorem~\ref{thm:louvre}(5a) gives $w_L,w_R\in B\cap D_c$. Because $w_L$ is a word of length $L\ge 1$ beginning with $c$ with all remaining letters in $\{c,b\}$, Theorem~\ref{thm:louvre}(5b) yields $c\le_\RR w_L\le_\RR c$, so $w_L\mathrel{\RR} c$. Dually, because $w_R$ ends with $c$, $w_R\mathrel{\LL} c$.
+with $c$ in the $x_1$-slot for $w_L$ and in the $x_j$-slot for $w_R$. Since $b\in B$ and $t$ absorbs $\mathbf{B}$, both $w_L$ and $w_R$ lie in $B$. Since $c\le_\J b$ and all letters of $w_L$ and $w_R$ belong to $\{c,b\}$, Theorem~\ref{thm:louvre}(5a) gives $w_L,w_R\in B\cap D_c$, and Theorem~\ref{thm:louvre}(5b) (and its dual) gives $w_L\mathrel{\RR} c$ and $w_R\mathrel{\LL} c$.
 
-Set $u:=w_Lw_R^d\in S_1$. Then:
-\begin{enumerate}[label=\textup{(\roman*)}]
-\item $u$ is a single $k$-ary product of elements of $B$, so $u\in B$;
-\item since $w_L,w_R\in D_c$, Theorem~\ref{thm:louvre}(5a) gives $u\in D_c$;
-\item by Theorem~\ref{thm:louvre}(5b) applied to $w_L$ and $d$ copies of $w_R$, $w_L\le_\RR w_Lw_R^d=u\le_\RR w_L$, so $u\mathrel{\RR} w_L\mathrel{\RR} c$;
-\item by the dual of Theorem~\ref{thm:louvre}(5b) applied to $w_R$ and the $d$ elements $(w_L,w_R,\dots,w_R)$, $w_R\le_\LL w_Lw_R^{d-1}w_R=u\le_\LL w_R$, so $u\mathrel{\LL} w_R\mathrel{\LL} c$.
-\end{enumerate}
-Hence $u\in B\cap H_c$. By Theorem~\ref{thm:louvre}(7), $H_c$ is closed under $f$, so $B\cap H_c$ is a nonempty subalgebra of $H_c$ absorbed by the restriction of $t$ to $H_c$ (of length $L$). Because $H_c$ is algebraically absorption-free, $B\cap H_c=H_c$, and therefore $c=ab^d\in H_c\subseteq B$.
-
-Dually, setting $c':=b^da\in S_1$ and forming $w'_L,w'_R\in B\cap D_{c'}$ with $w'_L\mathrel{\RR} c'$ and $w'_R\mathrel{\LL} c'$, the element $u':=(w'_L)^dw'_R$ lies in $B\cap H_{c'}$, forcing $H_{c'}\subseteq B$ and hence $b^da\in B$.
+Set $u:=w_Lw_R^d\in S_1$. Then $u$ is a single $k$-ary product in $B$, $u\in D_c$ by Theorem~\ref{thm:louvre}(5a), $u\mathrel{\RR} w_L\mathrel{\RR} c$ by Theorem~\ref{thm:louvre}(5b) applied to $w_L$ and $d$ copies of $w_R$, and $u\mathrel{\LL} w_R\mathrel{\LL} c$ by the dual of Theorem~\ref{thm:louvre}(5b) applied to $w_R$ and $(w_L,w_R,\dots,w_R)$. Hence $u\in B\cap H_c$, so $H_c$ meets $\mathbf{B}$. By Theorem~\ref{thm:louvre}(7), $B\cap H_c$ is a nonempty subalgebra of $H_c$ absorbed by the restriction of $t$ to $H_c$ (of length $L$). By hypothesis, $B\cap H_c=H_c$, so $c=ab^d\in H_c\subseteq B$. Dually, setting $c':=b^da$ produces $u':=(w'_L)^dw'_R\in B\cap H_{c'}$, forcing $H_{c'}\subseteq B$ and $b^da\in B$.
 \end{proof}
 
-Fix an $\HH$-class $H=H_x$ inside $S=\bigsqcup_{i=0}^{d-1} S_i$ ($d\ge 2$), and suppose $\mathbf{C}\leqslant H$ is a nonempty subalgebra with $\mathbf{C}\trianglelefteq H$ via an idempotent term $t(x_1,\dots,x_s)$ of length $L=1+hd$ ($h\ge 1$). Pick $b\in\mathbf{C}$. By Theorem~\ref{thm:louvre}(7), every $z\in H$ satisfies $z^d=e_x$ and has two-sided inverse $z^{-1}=e_xz^{d-1}=z^{d-1}\in e_xSe_x$ (as $d\ge 2$). Therefore the subsemigroup $G:=\langle H\rangle\leqslant e_xSe_x$ generated by $H$ is a \emph{group} with identity $1_G:=e_x$, the \emph{covering group} of $H$. Setting $H_0:=G\cap S_0$, the $\mathbb{Z}/d\mathbb{Z}$-grading of $S$ yields a normal subgroup $H_0\trianglelefteq G$ with $G/H_0=\langle bH_0\rangle\cong C_d$, $H=G\cap S_1=H_0b$, and $z^d=1_G$ for all $z\in H_0b$. Define
+Fix an $\HH$-class $H=H_x$ of $S_1$ ($d\ge 2$) meeting $\mathbf{B}$, and let $\mathbf{C}\leqslant H$ be a nonempty subalgebra with $\mathbf{C}\trianglelefteq H$ via an idempotent term $t(x_1,\dots,x_s)$ of length $L=1+hd$ ($h\ge 1$). Pick $b\in\mathbf{C}$. By Theorem~\ref{thm:louvre}(7), every $z\in H$ satisfies $z^d=e_x$ and has two-sided inverse $z^{-1}=z^{d-1}\in e_xSe_x$ (as $d\ge 2$). Hence the subsemigroup $G:=\langle H\rangle\leqslant e_xSe_x$ generated by $H$ is a \emph{group} with identity $1_G:=e_x$, the \emph{covering group} of $H$. Setting $H_0:=G\cap S_0$, the $\mathbb{Z}/d\mathbb{Z}$-grading of $S$ yields $H_0\trianglelefteq G$, $G/H_0=\langle bH_0\rangle\cong C_d$, $H=G\cap S_1=H_0b$, and $z^d=1_G$ for all $z\in H_0b$. Define
 \[
 K := \{g\in H_0 : gb\in\mathbf{C}\} \qquad\text{and}\qquad M := K\langle b\rangle\leqslant G.
 \]
-For $g_1,g_2\in K$, we have $g_1g_2b=(g_1b)b^{d-1}(g_2b)\in\mathbf{C}$ and $g_1^{-1}b=b(g_1b)^{d-1}b\in\mathbf{C}$ (valid $k$-ary products using $b^d=1_G$ and $(g_1b)^d=1_G$), so $K$ is a subgroup of $H_0$. Moreover, $(bg_1b^{-1})b=b(g_1b)b^{d-1}\in\mathbf{C}$, so conjugation by $b$ maps $K$ into $K$; since conjugation by $b$ has finite order dividing $d$, $b$ normalizes $K$. Because $\langle b\rangle\cap H_0=\{1_G\}$ (by the $\mathbb{Z}/d\mathbb{Z}$-grading and $b^d=1_G$), we have $M=K\rtimes\langle b\rangle$, $M\cap H_0=K$, and $M\cap H_0b=Kb=\mathbf{C}$. Thus $\mathbf{C}=H$ if and only if $M=G$.
+For $g_1,g_2\in K$, $g_1g_2b=(g_1b)b^{d-1}(g_2b)\in\mathbf{C}$ and $g_1^{-1}b=b(g_1b)^{d-1}b\in\mathbf{C}$ (valid $k$-ary products using $b^d=1_G$ and $(g_1b)^d=1_G$), so $K\leqslant H_0$. Also $(bg_1b^{-1})b=b(g_1b)b^{d-1}\in\mathbf{C}$, so conjugation by $b$ (of finite order dividing $d$) maps $K$ into $K$ and hence normalizes $K$. Because $\langle b\rangle\cap H_0=\{1_G\}$, we have $M=K\rtimes\langle b\rangle$, $M\cap H_0=K$, and $M\cap H_0b=Kb=\mathbf{C}$. Thus $\mathbf{C}=H$ iff $M=G$.
 
 \begin{lemma}[Solvable-Subgroup Absorption Lemma ($\heart$)]\label{lem:solv-abs}
 Let $G=H_0\langle b\rangle$ be a group (finite or infinite) with normal subgroup $H_0\trianglelefteq G$, cyclic quotient $G/H_0=\langle bH_0\rangle\cong C_d$ ($d\ge 1$), and $z^d=1$ for all $z\in H_0b$. Let $M\leqslant G$ be a subgroup containing $b$ such that $C_H:=M\cap H_0b$ is absorbed in the $k$-ary group $H:=H_0b$ ($k=d+1$) by an idempotent term $t(x_1,\dots,x_s)$ of admissible length $L=1+hd$ ($h\ge 1$). Then $M$ satisfies property~\textup{($\heart$)}:
@@ -254,28 +258,26 @@ In particular, every abelian subgroup $A\leqslant G$ normalized by some $x\in M\
 \end{lemma}
 
 \begin{proof}
-Every word in $H_0b$ of length $L=1+hd$ evaluates in $G$ to an element of $H_0b$ and defines a valid $k$-ary term evaluation in $H$. We first prove that if $A\leqslant H_0$ is abelian and normalized by some $x\in M\cap H_0b$, then $A\leqslant M$. Let $a\in A$. For each $1\le i\le s$, set
+Every word in $H_0b$ of length $L=1+hd$ evaluates in $G$ to an element of $H_0b$ and defines a valid $k$-ary term evaluation in $H$. First assume $A\leqslant H_0$ is abelian and normalized by $x\in M\cap H_0b$. Let $a\in A$. For each $1\le i\le s$, set
 \[
 y_i := t(x,\dots,x,ax,x,\dots,x)\in C_H\subseteq M,
 \]
-with $ax$ in the $i$-th slot and $x$ elsewhere. Since $x$ normalizes the abelian group $A$, all conjugates $x^jax^{-j}$ ($0\le j\le L-1$) lie in $A$ and pairwise commute. Moving all copies of $x$ to the right yields
+with $ax$ in the $i$-th slot and $x$ elsewhere. Since $x$ normalizes the abelian group $A$, all conjugates $x^jax^{-j}$ ($0\le j\le L-1$) lie in $A$ and pairwise commute. Pushing all copies of $x$ to the right gives
 \[
 y_i = \Bigl(\prod_{j=0}^{L-1} (x^jax^{-j})^{c_{i,j}}\Bigr)x^L = \Bigl(\prod_{j=0}^{L-1} (x^jax^{-j})^{c_{i,j}}\Bigr)x,
 \]
-where $c_{i,j}\in\mathbb{Z}_{\ge 0}$ counts the occurrences of $x_i$ in $t(x_1,\dots,x_s)$ preceded by exactly $j$ letter occurrences, and we used $x^L=x^{1+hd}=x$. Because $y_i,x\in M$, each element $w_i:=y_ix^{-1}$ lies in $M\cap A$. As $i$ ranges over $\{1,\dots,s\}$, each position $j\in\{0,\dots,L-1\}$ of the word $t$ holds a unique variable, so $\sum_{i=1}^s c_{i,j}=1$. By commutativity of $A$,
+where $c_{i,j}\in\mathbb{Z}_{\ge 0}$ counts the occurrences of $x_i$ in $t(x_1,\dots,x_s)$ preceded by exactly $j$ letter occurrences, and $x^L=x^{1+hd}=x$. Because $y_i,x\in M$, each $w_i:=y_ix^{-1}$ lies in $M\cap A$. As $i$ runs over $\{1,\dots,s\}$, each position $j\in\{0,\dots,L-1\}$ of $t$ holds a unique variable, so $\sum_{i=1}^s c_{i,j}=1$. By commutativity of $A$,
 \[
 \prod_{i=1}^s w_i = \prod_{j=0}^{L-1} (x^jax^{-j}) = (ax)^Lx^{-L} = (ax)x^{-1} = a,
 \]
-using the exact telescoping identity $(ax)^L=\bigl(\prod_{j=0}^{L-1} x^jax^{-j}\bigr)x^L$ together with $(ax)^d=1$ and $x^d=1$. Since every $w_i\in M$, we obtain $a\in M$, so $A\leqslant M$.
+using $(ax)^L=\bigl(\prod_{j=0}^{L-1} x^jax^{-j}\bigr)x^L$, $(ax)^d=1$, and $x^d=1$. Hence $a\in M$, so $A\leqslant M$.
 
-We now prove~($\heart$) by induction on the derived length $\ell$ of $S_0:=S_*\cap H_0$. Pick $x\in S_*\cap(M\cap H_0b)$. Since $xH_0=bH_0$ generates $G/H_0$, we have $S_*=S_0\langle x\rangle$. If $\ell=0$, then $S_0=\{1\}\leqslant M$ and $S_*=\langle x\rangle\leqslant M$. For $\ell\ge 1$, let $A:=S_0^{(\ell-1)}$ be the last nontrivial term of the derived series of $S_0$. Then $A\leqslant H_0$ is a characteristic abelian subgroup of $S_0$, hence normalized by $x$. By the abelian case above, $A\leqslant M$. Pass to the quotient $\overline{S}_*:=S_*/A$, with $\overline{S}_0:=S_0/A$ (of derived length $\ell-1$), $\overline{x}:=xA$, and $\overline{M}:=(M\cap S_*)/A$ (well-defined because $A\leqslant M\cap S_*$). Note that $\overline{S}_0\trianglelefteq\overline{S}_*$, $\overline{S}_*/\overline{S}_0=\langle\overline{x}\overline{S}_0\rangle\cong C_d$ (if $x^j\in A\leqslant H_0$ then $d\mid j$), $(\bar{g}\bar{x})^d=1$, and $t$ absorbs $\overline{M}\cap\overline{S}_0\bar{x}$ in $\overline{S}_0\bar{x}$ (lifting any $\bar{g}\in\overline{S}_0$ to $g\in S_0$). By the induction hypothesis, $\overline{S}_0\leqslant\overline{M}$, whence $S_0\leqslant M$ (as $A\leqslant M$) and $S_*=S_0\langle x\rangle\leqslant M$.
+We now prove~($\heart$) by induction on the derived length $\ell$ of $S_0:=S_*\cap H_0$. Pick $x\in S_*\cap(M\cap H_0b)$. Since $xH_0=bH_0$ generates $G/H_0$, $S_*=S_0\langle x\rangle$. If $\ell=0$, then $S_0=\{1\}\leqslant M$ and $S_*=\langle x\rangle\leqslant M$. For $\ell\ge 1$, let $A:=S_0^{(\ell-1)}$ be the last nontrivial derived subgroup of $S_0$. Then $A\leqslant H_0$ is characteristic in $S_0$ (hence normalized by $x$) and abelian, so $A\leqslant M$. Pass to $\overline{S}_*:=S_*/A$ with $\overline{S}_0:=S_0/A$ (derived length $\ell-1$), $\overline{x}:=xA$, and $\overline{M}:=(M\cap S_*)/A$ (well-defined since $A\leqslant M\cap S_*$). Then $\overline{S}_0\trianglelefteq\overline{S}_*$, $\overline{S}_*/\overline{S}_0=\langle\overline{x}\overline{S}_0\rangle\cong C_d$ (if $x^j\in A\leqslant H_0$ then $d\mid j$), $(\bar{g}\bar{x})^d=1$, and $t$ absorbs $\overline{M}\cap\overline{S}_0\bar{x}$ in $\overline{S}_0\bar{x}$. By induction, $\overline{S}_0\leqslant\overline{M}$, whence $S_0\leqslant M$ and $S_*=S_0\langle x\rangle\leqslant M$.
 
-Finally, if $A\leqslant G$ is any abelian subgroup normalized by $x\in M\cap H_0b$, then $S_*:=\langle A,x\rangle$ is solvable (abelian-by-cyclic) and contains $x\in M\cap H_0b$, so $A\leqslant S_*\leqslant M$ by~($\heart$).
+Finally, if $A\leqslant G$ is any abelian subgroup normalized by $x\in M\cap H_0b$, then $S_*:=\langle A,x\rangle$ is solvable (abelian-by-cyclic) and contains $x\in M\cap H_0b$, so $A\leqslant S_*\leqslant M$.
 \end{proof}
 
-\section{Resolution of Finite, Locally Finite, Locally Solvable, Ternary, and Quaternary Classes}\label{sec:resolution}
-
-We begin with the elementary theorem that resolves all finite $n$-ary semigroups without any appeal to the classification of finite simple groups, Feit-Thompson, Frobenius, or Kegel.
+\section{Resolution of Finite, Locally Finite, Locally Solvable, Idempotent Ternary, and Idempotent Quaternary Classes}\label{sec:resolution}
 
 \begin{theorem}[Finite Solvable-Subgroup Absorption Theorem]\label{thm:finite-abs}
 Let $G$ be a finite group, let $H\trianglelefteq G$ be a normal subgroup with cyclic quotient $G/H=\langle bH\rangle$, and let $M\leqslant G$ be a subgroup containing $b$. Assume property~\textup{($\heart$)}:
@@ -286,99 +288,98 @@ Then $M=G$.
 \end{theorem}
 
 \begin{proof}
-Suppose to the contrary that $M<G$, and choose a counterexample $(G,H,b,M)$ of minimum order $|G|$. Note that $H\neq 1$ (else $G=\langle b\rangle\leqslant M$). Put $X:=Hb$ and $K:=M\cap H$. Since $b\in M$ and $G/H=\langle bH\rangle$, we have $MH=G$, so $|M|/|K|=|G|/|H|$, and $M\cap X=Kb$ has size $|K|$.
+Suppose to the contrary that $M<G$, and choose a counterexample $(G,H,b,M)$ of minimum order $|G|$. Note $H\neq 1$ (else $G=\langle b\rangle\leqslant M$). Put $X:=Hb$ and $K:=M\cap H$. Since $b\in M$ and $G/H=\langle bH\rangle$, we have $MH=G$, so $|M|/|K|=|G|/|H|$, and $M\cap X=Kb$ has size $|K|$.
 
 \medskip
 \noindent\emph{Step 1: Every proper subgroup meeting $M\cap X$ lies in $M$.}
-Let $Q<G$ and pick $x\in Q\cap M\cap X$. Set $H_Q:=Q\cap H\trianglelefteq Q$ and $M_Q:=Q\cap M\leqslant Q$. Because $xH=bH$ generates $G/H$, the injection $Q/H_Q\hookrightarrow G/H$ is surjective, so $Q/H_Q=\langle xH_Q\rangle$. Moreover, $H_Qx=Q\cap X$: clearly $H_Qx\subseteq Q\cap X$, and conversely if $y\in Q\cap X$ then $yx^{-1}\in Q\cap H=H_Q$. Since $x\in M_Q$ and every solvable subgroup of $Q$ is solvable in $G$, the tuple $(Q,H_Q,x,M_Q)$ inherits~($\heart$). By minimality of $|G|$, $M_Q=Q$, i.e., $Q\leqslant M$. In particular, since $b\in M\cap X$, $M$ is a maximal subgroup of $G$.
+Let $Q<G$ and pick $x\in Q\cap M\cap X$. Set $H_Q:=Q\cap H\trianglelefteq Q$ and $M_Q:=Q\cap M\leqslant Q$. Because $xH=bH$ generates $G/H$, the injection $Q/H_Q\hookrightarrow G/H$ is surjective, so $Q/H_Q=\langle xH_Q\rangle$. Also $H_Qx=Q\cap X$ (if $y\in Q\cap X$ then $yx^{-1}\in Q\cap H=H_Q$). Since $x\in M_Q$, $(Q,H_Q,x,M_Q)$ inherits~($\heart$). By minimality of $|G|$, $M_Q=Q$, i.e., $Q\leqslant M$. In particular, since $b\in M\cap X$, $M$ is maximal in $G$.
 
 \medskip
 \noindent\emph{Step 2: $G$ has no nontrivial normal $p$-subgroup contained in $H$.}
-Suppose $1\neq P\trianglelefteq G$ is a $p$-subgroup with $P\leqslant H$. Then $P\langle b\rangle$ is solvable (a $p$-group extended by a cyclic group) and contains $b\in M\cap X$, so $P\leqslant M$ by~($\heart$). Consider $\overline{G}:=G/P$, $\overline{H}:=H/P\trianglelefteq\overline{G}$, $\overline{b}:=bP$, and $\overline{M}:=M/P$. Then $\overline{G}/\overline{H}=\langle\overline{b}\overline{H}\rangle$ and $\overline{b}\in\overline{M}<\overline{G}$. Since $P\leqslant H\cap M$, we have $\overline{M}\cap\overline{H}\overline{b}=(M\cap Hb)/P$, and the full preimage in $G$ of any solvable subgroup of $\overline{G}$ meeting $\overline{M}\cap\overline{H}\overline{b}$ is solvable (an extension of the $p$-group $P$ by a solvable group) and meets $M\cap Hb$, hence lies in $M$. Thus $(\overline{G},\overline{H},\overline{b},\overline{M})$ is a counterexample of strictly smaller order $|G/P|<|G|$, contradicting minimality.
+Suppose $1\neq P\trianglelefteq G$ is a $p$-subgroup with $P\leqslant H$. Then $P\langle b\rangle$ is solvable and contains $b\in M\cap X$, so $P\leqslant M$ by~($\heart$). Form $\overline{G}:=G/P$, $\overline{H}:=H/P\trianglelefteq\overline{G}$, $\overline{b}:=bP$, and $\overline{M}:=M/P$. Then $\overline{G}/\overline{H}=\langle\overline{b}\overline{H}\rangle$ and $\overline{b}\in\overline{M}<\overline{G}$. Since $P\leqslant H\cap M$, we have $\overline{M}\cap\overline{H}\overline{b}=(M\cap Hb)/P$, and the full preimage in $G$ of any solvable subgroup of $\overline{G}$ meeting $\overline{M}\cap\overline{H}\overline{b}$ is solvable (extension of the $p$-group $P$ by a solvable group) and meets $M\cap Hb$, hence lies in $M$. Thus $(\overline{G},\overline{H},\overline{b},\overline{M})$ is a strictly smaller counterexample, contradicting minimality.
 
 \medskip
 \noindent\emph{Step 3: $N_G(M)=M$.}
-Because $M$ is maximal in $G$, either $N_G(M)=M$ or $M\trianglelefteq G$. Suppose $M\trianglelefteq G$. Then $K=M\cap H\trianglelefteq G$.
+Because $M$ is maximal in $G$, either $N_G(M)=M$ or $M\trianglelefteq G$. Suppose $M\trianglelefteq G$; then $K=M\cap H\trianglelefteq G$.
 \begin{itemize}
-\item If $K\neq 1$, choose a prime $p\mid |K|$ and $P\in\Syl_p(K)$. By the Frattini argument, $G=KN_G(P)$. By Step~2, $P$ is not normal in $G$, so $N_G(P)<G$. Writing $b=kx$ with $k\in K$ and $x\in N_G(P)$, we have $x=k^{-1}b\in N_G(P)\cap M\cap X$ (as $K\leqslant M\cap H$). By Step~1, $N_G(P)\leqslant M$, so $G=KN_G(P)\leqslant M$, contradicting $M<G$.
-\item If $K=1$, then $[M,H]\leqslant M\cap H=1$ (as both $M$ and $H$ are normal in $G$). In particular, $b\in M$ centralizes every $h\in H$, so $\langle b,h\rangle$ is abelian (hence solvable) and contains $b\in M\cap X$. By~($\heart$), $h\in M$ for all $h\in H$, so $G=H\langle b\rangle\leqslant M$, contradicting $M<G$.
+\item If $K\neq 1$, pick a prime $p\mid |K|$ and $P\in\Syl_p(K)$. By the Frattini argument, $G=KN_G(P)$. By Step~2, $N_G(P)<G$. Writing $b=kx$ ($k\in K, x\in N_G(P)$), we get $x=k^{-1}b\in N_G(P)\cap M\cap X$. By Step~1, $N_G(P)\leqslant M$, so $G=KN_G(P)\leqslant M$, contradiction.
+\item If $K=1$, then $[M,H]\leqslant M\cap H=1$. Thus $b\in M$ centralizes every $h\in H$, so $\langle b,h\rangle$ is abelian (solvable) and contains $b\in M\cap X$. By~($\heart$), $H\leqslant M$, so $G=H\langle b\rangle\leqslant M$, contradiction.
 \end{itemize}
 Hence $N_G(M)=M$.
 
 \medskip
 \noindent\emph{Step 4: The conjugates of $M$ partition $X$.}
-Since $G/H$ is abelian, $X=Hb$ is invariant under conjugation by $G$. For every $g\in G$, the tuple $(G,H,b^g,M^g)$ satisfies~($\heart$) with the same coset $Hb^g=X$, so Step~1 holds relative to $M^g$: every proper subgroup $Q<G$ meeting $M^g\cap X$ satisfies $Q\leqslant M^g$. If two conjugates $M^{g_1},M^{g_2}$ share an element of $X$, then $M^{g_2}<G$ meets $M^{g_1}\cap X$, giving $M^{g_2}\leqslant M^{g_1}$, and hence $M^{g_1}=M^{g_2}$ (equal orders). Thus distinct conjugates of $M$ have pairwise disjoint intersections with $X$. By Step~3 there are $[G:M]$ distinct conjugates, and each intersection $M^g\cap X=(M\cap X)^g$ has size $|K|$. Therefore
+Since $G/H$ is abelian, $X=Hb$ is invariant under conjugation by $G$. For every $g\in G$, $(G,H,b^g,M^g)$ satisfies~($\heart$) with $Hb^g=X$, so Step~1 holds relative to $M^g$. If two conjugates $M^{g_1},M^{g_2}$ share an element of $X$, then $M^{g_2}<G$ meets $M^{g_1}\cap X$, giving $M^{g_2}\leqslant M^{g_1}$ and hence $M^{g_1}=M^{g_2}$. Thus distinct conjugates have pairwise disjoint intersections with $X$. By Step~3 there are $[G:M]$ distinct conjugates, each meeting $X$ in $|K|$ elements, so
 \[
 \Bigl|\bigcup_{g\in G} (M^g\cap X)\Bigr| = [G:M]\cdot |K| = \frac{|G|}{|M|}|K| = |H| = |X|,
 \]
-so $X=\bigcup_{g\in G}(M^g\cap X)$.
+whence $X=\bigcup_{g\in G}(M^g\cap X)$.
 
 \medskip
 \noindent\emph{Step 5: Contradiction via Sylow subgroups of $H$.}
-Let $p$ be any prime dividing $|H|$, and choose $P\in\Syl_p(H)$. By the Frattini argument, $G=HN_G(P)$. Writing $b=hx$ with $h\in H$ and $x\in N_G(P)$, we have $x=h^{-1}b\in N_G(P)\cap X$. By Step~4, there exists $g\in G$ such that $x\in M^g\cap X$. By Step~2, $P$ is not normal in $G$, so $N_G(P)<G$. Applying Step~1 relative to $M^g$ yields $N_G(P)\leqslant M^g$. In particular, $P\leqslant M^g\cap H=K^g$, so $|H|_p=|P|$ divides $|K^g|=|K|$. Since this holds for every prime divisor $p$ of $|H|$, we obtain $|H|\mid |K|$. Because $K\leqslant H$, this forces $K=H$, hence $H\leqslant M$ and $G=H\langle b\rangle\leqslant M$, contradicting $M<G$.
+For any prime $p\mid |H|$, choose $P\in\Syl_p(H)$. By the Frattini argument, $G=HN_G(P)$. Writing $b=hx$ ($h\in H,x\in N_G(P)$), we get $x=h^{-1}b\in N_G(P)\cap X$. By Step~4, $x\in M^g\cap X$ for some $g\in G$. By Step~2, $N_G(P)<G$. Applying Step~1 relative to $M^g$ gives $N_G(P)\leqslant M^g$, hence $P\leqslant M^g\cap H=K^g$, so $|H|_p=|P|\mid |K|$. Since this holds for every prime divisor $p$ of $|H|$, we obtain $|H|\mid |K|$, hence $K=H$, $H\leqslant M$, and $G=H\langle b\rangle\leqslant M$, contradicting $M<G$.
 \end{proof}
 
-We now complete the proof of Theorem~\ref{thm:main}.
-
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
-Part~(a) is Proposition~\ref{prop:degen}. For part~(b), the equivalence of~(1), (2), and~(3) for $\text{(2)}\Rightarrow\text{(3)}$ and $\text{(3)}\Rightarrow\text{(1)}$ holds by~\cite[Theorem~3.2]{Basic2015}. For $\text{(1)}\Rightarrow\text{(2)}$, case~(i) ($n=2$) is~\cite[Theorem~2.1]{Basic2015}.
+Part~(a) is Proposition~\ref{prop:degen}. For part~(b), $\text{(2)}\Rightarrow\text{(3)}$ and $\text{(3)}\Rightarrow\text{(1)}$ hold by~\cite[proof of Theorem~3.2]{Basic2015}. Case~(i) ($n=2$) is~\cite[Theorem~2.1]{Basic2015}.
 
-Assume henceforth that $n\ge 3$ and $\emptyset\neq\mathbf{B}<\mathbf{A}$ with $\mathbf{B}\trianglelefteq\mathbf{A}$. By Proposition~\ref{prop:degen}, pass to the idempotent $k$-ary reduct ($k\ge n\ge 3$, $d:=k-1\ge 2$). By Theorem~\ref{thm:hred} and Lemma~\ref{lem:solv-abs}, it suffices to show that for every group $G=H_0\langle b\rangle$ with $H_0\trianglelefteq G$, $G/H_0=\langle bH_0\rangle\cong C_d$, $z^d=1$ for all $z\in H_0b$, and every subgroup $M\leqslant G$ containing $b$ with property~($\heart$), we have $M=G$.
+Assume now that $n\ge 3$ and $\emptyset\neq\mathbf{B}<\mathbf{A}$ with $\mathbf{B}\trianglelefteq\mathbf{A}$ (via an absorbing term of length $\ell>1$). Choose an admissible integer $k\ge 3$ with $k\equiv 1\pmod{n-1}$ and $a^k\approx a$ on $\mathbf{A}$ (taking $k=\ell$ in cases~(ii), (iii); the specified $k$ in~(iv); $k=3$ in~(v); and $k=4$ in~(vi)). By Proposition~\ref{prop:degen}(3), pass to the idempotent $k$-ary reduct $\mathbf{A}_k=(A,f_k)$ ($d:=k-1\ge 2$), with an absorbing term of admissible length $L\equiv 1\pmod d$. By Theorem~\ref{thm:hred} and Lemma~\ref{lem:solv-abs}, it suffices to show that for every $\HH$-class $H=H_0b$ meeting $\mathbf{B}$, every subgroup $M\leqslant G=\langle H\rangle$ containing $b$ and satisfying~($\heart$) equals $G$.
 
-\emph{(ii) $\mathbf{A}$ finite.} Since $H_0$ is in bijection with the $\HH$-class $H_0b\subseteq A$ and $|G/H_0|=d$ is finite, $G$ is finite. Theorem~\ref{thm:finite-abs} yields $M=G$.
+\emph{(ii) $\mathbf{A}$ finite.} Since $H_0$ bijects with $H_0b\subseteq A$ and $|G/H_0|=d<\infty$, $G$ is finite. Theorem~\ref{thm:finite-abs} gives $M=G$.
 
-\emph{(iii) $H_0$ locally finite.} Let $g\in H_0$ be arbitrary, and put $F:=\langle b^jgb^{-j} : 0\le j<d\rangle\leqslant H_0$. Because $H_0$ is locally finite, $F$ is finite. Since $b^d=1$, $b$ normalizes $F$, so $G_F:=F\langle b\rangle$ is a finite group with $F\trianglelefteq G_F$ and $G_F/F=\langle bF\rangle$. Moreover, $(G_F,F,b,M\cap G_F)$ inherits property~($\heart$) from $G$ (as $Fb\subseteq H_0b$ and every solvable subgroup of $G_F$ is solvable in $G$). By Theorem~\ref{thm:finite-abs}, $M\cap G_F=G_F$, so $g\in M$. Since $g\in H_0$ was arbitrary, $G=H_0\langle b\rangle\leqslant M$.
+\emph{(iii) $\mathbf{A}$ locally finite.} Under the bijection $H_0\to H_0b$, $g\mapsto gb$, kernel multiplication and inversion are given by $(u,v)\mapsto ub^{d-1}v$ and $u\mapsto bu^{d-1}b$ (both valid $k$-ary term operations). Hence any finitely generated subgroup $F\leqslant H_0$ lies inside the image of a finitely generated subalgebra of $\mathbf{A}_k$ containing $b$, which is finite because $\mathbf{A}$ is locally finite. Thus $H_0$ is locally finite, so case~(iv) applies.
 
-\emph{(iv) $H_0$ locally solvable.} Let $g\in H_0$ and set $S_*:=\langle g,b\rangle\leqslant G$. Since $b^d=1$, the normal subgroup $S_0:=S_*\cap H_0$ is generated by the finite set $\{b^jgb^{-j} : 0\le j<d\}$. Because $H_0$ is locally solvable, $S_0$ is solvable; since $S_*/S_0$ is cyclic, $S_*$ is solvable. As $b\in S_*\cap(M\cap H_0b)$, property~($\heart$) gives $S_*\leqslant M$, so $g\in M$. Hence $M=G$.
+\emph{(iv) Each $\HH$-class meeting $\mathbf{B}$ has $H_0$ locally finite or locally solvable.} Fix an $\HH$-class $H=H_0b$ meeting $\mathbf{B}$ and any $g\in H_0$. Put $F:=\langle b^jgb^{-j} : 0\le j<d\rangle\leqslant H_0$. Since $b^d=1$, $b$ normalizes $F$, and $G_F:=F\langle b\rangle$ satisfies $F\trianglelefteq G_F$, $G_F/F=\langle bF\rangle$, and $G_F\cap H_0=F$ (as $\langle b\rangle\cap H_0=\{1\}$).
+\begin{itemize}
+\item If $H_0$ is locally finite, then $F$ is finite, hence $G_F$ is finite. Since $(G_F,F,b,M\cap G_F)$ inherits~($\heart$), Theorem~\ref{thm:finite-abs} yields $M\cap G_F=G_F$, so $g\in M$.
+\item If $H_0$ is locally solvable, then $F$ is solvable (being finitely generated inside $H_0$), so $G_F$ is solvable (extension of $F$ by a cyclic group) and contains $b\in M\cap H_0b$. By~($\heart$), $G_F\leqslant M$, so $g\in M$.
+\end{itemize}
+Since $g\in H_0$ was arbitrary, $G=H_0\langle b\rangle\leqslant M$.
 
-\emph{(v) $(n,k)=(3,3)$ (finite or infinite).} Here $d=2$, so $b^2=1$ and $(gb)^2=1$ for all $g\in H_0$. Defining $\sigma(g):=bgb^{-1}\in\Aut(H_0)$, we obtain $g\sigma(g)=(gb)^2b^{-2}=1$, so $\sigma(g)=g^{-1}$ for all $g\in H_0$. Since $\sigma$ is a homomorphism, $(g_1g_2)^{-1}=g_1^{-1}g_2^{-1}$ while also $(g_1g_2)^{-1}=g_2^{-1}g_1^{-1}$, so $H_0$ is abelian (hence solvable). Case~(iv) gives $M=G$.
+\emph{(v) Idempotent ternary semigroups ($n=3,a^3\approx a$).} With $k=3$, we have $d=2$, $b^2=1$, and $(gb)^2=1$ for all $g\in H_0$. Let $\sigma:=\Int(b)|_{H_0}\in\Aut(H_0)$, so $\sigma(g)=bgb^{-1}\in H_0$. Then $g\sigma(g)=(gb)^2b^{-2}=1$, so $\sigma(g)=g^{-1}$ for all $g\in H_0$. Because $\sigma$ is a homomorphism, $(g_1g_2)^{-1}=g_1^{-1}g_2^{-1}$ while also $(g_1g_2)^{-1}=g_2^{-1}g_1^{-1}$. Hence $H_0$ is abelian (thus locally solvable), and~(iv) gives $M=G$.
 
-\emph{(vi) $(n,k)=(4,4)$ (finite or infinite).} Here $d=3$, so $b^3=1$ and $(gb)^3=1$ for all $g\in H_0$. Defining $\sigma(g):=bgb^{-1}\in\Aut(H_0)$, we have $\sigma^3=\id$ and
+\emph{(vi) Idempotent quaternary semigroups ($n=4,a^4\approx a$).} With $k=4$, we have $d=3$, $b^3=1$, and $(gb)^3=1$ for all $g\in H_0$. Let $\sigma:=\Int(b)|_{H_0}\in\Aut(H_0)$, so $\sigma(g)=bgb^{-1}\in H_0$, $\sigma^3=\id$, and
 \[
 g\sigma(g)\sigma^2(g) = (gb)^3b^{-3} = 1 \qquad (\forall g\in H_0).
 \]
-Replacing $g$ by $g^{-1}$ yields $g^{-1}\sigma(g)^{-1}\sigma^2(g)^{-1}=1$, and taking inverses gives $\sigma^2(g)\sigma(g)g=1$. Comparing the two expressions for $\sigma^2(g)$, we obtain
-\[
-(g\sigma(g))^{-1} = \sigma^2(g) = (\sigma(g)g)^{-1},
-\]
-so $[g,\sigma(g)]=1$. Applying $\sigma$ cyclically shows that $g$, $\sigma(g)$, and $\sigma^2(g)$ pairwise commute. Hence $A_g:=\langle g,\sigma(g),\sigma^2(g)\rangle\leqslant H_0$ is abelian and normalized by $b$. Therefore $A_g\langle b\rangle$ is solvable (abelian-by-cyclic) and contains $b\in M\cap H_0b$, so property~($\heart$) yields $g\in A_g\leqslant M$. Since $g\in H_0$ was arbitrary, $M=G$.
+Replacing $g$ by $g^{-1}$ yields $g^{-1}\sigma(g)^{-1}\sigma^2(g)^{-1}=1$, and taking inverses gives $\sigma^2(g)\sigma(g)g=1$. Comparing the two expressions for $\sigma^2(g)$ yields $(g\sigma(g))^{-1}=\sigma^2(g)=(\sigma(g)g)^{-1}$, so $[g,\sigma(g)]=1$. Applying $\sigma$ cyclically shows that $g$, $\sigma(g)$, and $\sigma^2(g)$ pairwise commute. Hence $A_g:=\langle g,\sigma(g),\sigma^2(g)\rangle\leqslant H_0$ is abelian and normalized by $b$, so $A_g\langle b\rangle$ is solvable (abelian-by-cyclic) and contains $b\in M\cap H_0b$. By~($\heart$), $g\in A_g\leqslant M$. Since $g\in H_0$ was arbitrary, $M=G$.
 \end{proof}
 
 \begin{remark}[Remaining open case]
-By Theorem~\ref{thm:main}, the only remaining open case of Ba\v{s}i\'c's Conjecture~3.1 (for proper nonempty subalgebras $\emptyset\neq\mathbf{B}<\mathbf{A}$) is that of an \emph{infinite} $n$-ary semigroup with idempotent reduct arity $k\ge 5$ having an $\HH$-class whose covering kernel $H_0$ is neither locally finite nor locally solvable. (Note that any such $H_0$ satisfies $(gb)^d=1$ for all $g\in H_0$ with $d=k-1\ge 4$; in particular, for $k=5$, $d=4$ and $H_0$ admits a splitting automorphism of order $4$ or satisfies an exponent-$4$ identity.)
+By Theorem~\ref{thm:main}, the only remaining open case of Ba\v{s}i\'c's Conjecture~3.1 (for $\emptyset\neq\mathbf{B}<\mathbf{A}$) is that of an \emph{infinite} $n$-ary semigroup where, for every admissible $k>1$ with $k\equiv 1\pmod{n-1}$ and $a^k\approx a$ (necessarily $k\ge 5$), some $\HH$-class meeting $\mathbf{B}$ in $\mathbf{A}_k$ has a covering kernel $H_0$ that is neither locally finite nor locally solvable. In particular, when $k=5$ ($d=4$), every $x\in H_0b$ induces $\alpha_x:=\Int(x)|_{H_0}\in\Aut(H_0)$ with $\alpha_x^4=\id$ and $g\alpha_x(g)\alpha_x^2(g)\alpha_x^3(g)=1$ for all $g\in H_0$. At least one $\alpha_x$ must have \emph{exact} order $4$: otherwise $\alpha_x^2=\id$ for all $x\in H_0b$, so $(gb)^2$ and $b^2$ centralize $H_0$, giving $g\sigma(g)=(gb)^2b^{-2}\in Z(H_0)$; then $\sigma=\Int(b)|_{H_0}$ induces inversion on $H_0/Z(H_0)$, forcing $H_0/Z(H_0)$ abelian and hence $H_0$ nilpotent of class at most $2$ (solvable), a contradiction.
 \end{remark}
 
 \section*{Acknowledgments}
 
-The author is grateful to an anonymous referee whose thorough audit of an earlier draft identified several mathematical and citation errors and contributed the elementary Sylow-Frattini proof of Theorem~\ref{thm:finite-abs} as well as the commuting-orbit argument for $(n,k)=(4,4)$. No external funding is declared.
+The author is grateful to an anonymous referee whose thorough audits identified errors in earlier drafts, contributed the elementary Sylow-Frattini proof of Theorem~\ref{thm:finite-abs}, the commuting-orbit argument for idempotent quaternary semigroups, the witness-length adjustment in Proposition~\ref{prop:degen}(3a), and the exact-order-four observation in the final remark. No external funding is declared.
 
 \appendix
 
 \section{Supporting Verification Artifacts and Lean~4 Audit Table}\label{app:verify}
 
-No theorem in Sections~\ref{sec:prelim} through~\ref{sec:resolution} relies on computer verification or Lean for its proof. The companion repository provides three distinct supporting verification layers:
+No theorem in Sections~\ref{sec:prelim} through~\ref{sec:resolution} relies on computer verification or Lean for its proof. The companion repository provides three supporting verification layers:
 
 \begin{enumerate}[label=\textup{(\alph*)}]
-\item \emph{Integer and tuple Python checks (\texttt{src/verify\_zero\_float.py}):} Written using only integer, tuple, set, and permutation arithmetic (standard library imports only). Syntactic AST verification records \texttt{float\_calls = 0}, \texttt{float\_consts = 0}, and \texttt{true\_divs = 0} (note that syntactic AST inspection certifies only the script's own syntax, not arbitrary external libraries). It checks:
+\item \emph{Integer and tuple Python checks (\texttt{src/verify\_zero\_float.py}):} Written using only integer, tuple, set, and permutation arithmetic (standard library imports only). Syntactic AST verification records \texttt{float\_calls = 0}, \texttt{float\_consts = 0}, and \texttt{true\_divs = 0} (certifying only the script's own syntax). It verifies:
 \begin{itemize}
 \item the degenerate counterexample on $(\mathbb{Z}_{>0},+_n)$ for $n\in\{2,3,4,5,6\}$;
-\item the parity cover of $S_3$ ($n=k=3$, $|S_0|=|S_1|=3$, $a^3=a$);
-\item a $16$-element graded rectangular-band semilattice cover on $\{0,1\}^4$, with multiplication $(l_1,x_1,y_1,g_1)(l_2,x_2,y_2,g_2)=(\min(l_1,l_2),l_x,r_y,(g_1+g_2)\bmod 2)$ where $(l_x,r_y)=(x_1,y_1)$ if $l_1<l_2$, $(x_2,y_2)$ if $l_2<l_1$, and $(x_1,y_2)$ if $l_1=l_2$ ($|S_0|=|S_1|=8$, $a^3=a$ on $S_1$, meet GLB verified);
+\item the positive graded parity cover of $S_3$ ($n=k=3$, $|S_0^+|=|S_1^+|=3$, $a^3=a$; adjoining the fresh identity gives $|S_0|=4$);
+\item a $16$-element positive graded rectangular-band semilattice cover on $\{0,1\}^4$, with multiplication $(l_1,x_1,y_1,g_1)(l_2,x_2,y_2,g_2)=(\min(l_1,l_2),l_x,r_y,(g_1+g_2)\bmod 2)$ where $(l_x,r_y)=(x_1,y_1)$ if $l_1<l_2$, $(x_2,y_2)$ if $l_2<l_1$, and $(x_1,y_2)$ if $l_1=l_2$ ($|S_0^+|=|S_1^+|=8$, $a^3=a$ on $S_1^+$, meet GLB verified; adjoining the fresh identity gives $|S_0|=9$);
 \item the Heisenberg group over $\mathbb{F}_3$ (order $27$, nilpotency class $2$, derived subgroup order $3$) for $(n,k)=(4,4)$;
-\item bounded solvable-subgroup absorption closures reaching the full group $G$ in $S_5$ (orders $2,4,6$, $|G|=120$), $S_6$ (order $2$, $|G|=720$), $\PGL(2,7)$ (orders $2,6,8$, $|G|=336$), $\PGL(2,9)$ (order $2$, $|G|=720$), $\PGL(2,11)$ ($66$ outer involutions, $|G|=1320$), $M_{10}$ (orders $4,8$, $180$ elements each, $|G|=720$), and $P\Gamma L(2,8)$ (opposite Borels of order $56$, $|G|=1512$).
+\item bounded solvable-subgroup absorption closures reaching the full group $G$ in $S_5$ (outer orders $2,4,6$, $|G|=120$), $S_6$ (outer order $2$, $|G|=720$), $\PGL(2,7)$ (outer orders $2,6,8$, $|G|=336$), $\PGL(2,9)$ (outer order $2$, $|G|=720$), $\PGL(2,11)$ ($66$ outer involutions, $|G|=1320$), $M_{10}$ (outer-coset counts: $180$ elements of order $4$ and $180$ elements of order $8$, $|G|=720$), and $P\Gamma L(2,8)$ (opposite Borels of order $56$ in the linear subgroup $\PSL(2,8)$, $|G|=1512$).
 \end{itemize}
 The test suite \texttt{tests/test\_basic.py} executes under \texttt{pytest -W error} ($4$ tests).
 
 \item \emph{High-precision numerical consistency check (\texttt{src/hp\_check.py}):} Evaluates $8$ rational group-index identities at $50$-digit precision using \texttt{mpmath} (arbitrary-precision floating point), checking that each absolute difference vanishes at that precision. This is a numerical consistency check, not an exact rational proof.
 
-\item \emph{Pure-\texttt{Init} Lean~4.36.0 formalization (\texttt{BasicConjecture.lean}, 755 lines):} Built without Mathlib under \texttt{-DwarningAsError=true}, with zero \texttt{sorry} and zero custom axioms; audited by \texttt{AuditAxioms.lean} ($40$ declarations) and checked via \texttt{lake env leanchecker --fresh BasicConjecture}. Lean formalizes the \emph{abstract} graded periodic cover kernel (\texttt{GradedCover}, \texttt{PeriodicCover}), the \emph{abstract} group-theoretic kernels (\texttt{Grp}, including \texttt{ternary\_idempotent\_abelian}), the arithmetic witness \texttt{degenerate\_full\_subsemigroup}, and three concrete model instances (\texttt{trivialCover}, \texttt{boolSemilatticeCover}, \texttt{z2TernaryCover}). Lean does \emph{not} formalize the Post/graded cover construction, bicyclic exclusion, Theorem~\ref{thm:hred}, Lemma~\ref{lem:solv-abs}, Theorem~\ref{thm:finite-abs}, or the $(n,k)=(4,4)$ theorem.
+\item \emph{Pure-\texttt{Init} Lean~4.36.0 formalization (\texttt{lean/BasicConjecture.lean}, 755 lines):} Built without Mathlib under \texttt{-DwarningAsError=true}, with zero \texttt{sorry} and zero custom axioms; audited by \texttt{AuditAxioms.lean} ($40$ declarations) and checked via \texttt{lake env leanchecker --fresh BasicConjecture}. Lean formalizes the \emph{abstract} graded periodic cover kernel (\texttt{GradedCover}, \texttt{PeriodicCover}), the \emph{abstract} group-theoretic kernels (\texttt{Grp}, including \texttt{ternary\_idempotent\_abelian}), the arithmetic witness \texttt{degenerate\_full\_subsemigroup} (stated on \texttt{Nat}, with witness $a=1\in\mathbb{Z}_{>0}$), and three concrete model instances (\texttt{trivialCover}, \texttt{boolSemilatticeCover}, \texttt{z2TernaryCover}). Lean does \emph{not} formalize the graded cover construction, bicyclic exclusion, Theorem~\ref{thm:hred}, Lemma~\ref{lem:solv-abs}, Theorem~\ref{thm:finite-abs}, or the $(n,k)=(4,4)$ theorem.
 \end{enumerate}
 
 \subsection*{Lean~4.36.0 audited declarations and statement summaries}
 
-Table~\ref{tab:lean-audit} lists all $40$ declarations audited in \texttt{lean/AuditAxioms.lean}, their exact standard axiom dependencies reported by Lean~4.36.0, and a concise summary of each theorem statement. All $40$ depend only on subsets of $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$; $15$ declarations depend on no axioms, $14$ on \texttt{propext} only, $1$ on $\{\texttt{propext},\texttt{Quot.sound}\}$, and $10$ on all three standard axioms.
+Table~\ref{tab:lean-audit} lists all $40$ declarations audited in \texttt{lean/AuditAxioms.lean}, their exact standard axiom dependencies reported by Lean~4.36.0, and accurate summaries of their formalized statements (including required hypotheses). All $40$ depend only on subsets of $\{\texttt{propext},\texttt{Classical.choice},\texttt{Quot.sound}\}$: $15$ declarations depend on no axioms, $14$ on \texttt{propext} only, $1$ on $\{\texttt{propext},\texttt{Quot.sound}\}$, and $10$ on all three.
 
-{\scriptsize\begin{longtable}{@{}p{0.54\textwidth}p{0.16\textwidth}p{0.26\textwidth}@{}}
+{\scriptsize\begin{longtable}{@{}p{0.55\textwidth}p{0.15\textwidth}p{0.26\textwidth}@{}}
 \caption{All $40$ audited declarations in \texttt{lean/AuditAxioms.lean} (Lean~4.36.0, Pure-\texttt{Init}, \texttt{-DwarningAsError=true}).}\label{tab:lean-audit}\\
 \toprule
 \textbf{Declaration} & \textbf{Axioms} & \textbf{Statement summary} \\
@@ -406,35 +407,36 @@ Table~\ref{tab:lean-audit} lists all $40$ declarations audited in \texttt{lean/A
 \texttt{BasicConjecture.PeriodicCover.pow\_d\_mul\_self} & \texttt{propext} & $a^da=a$ ($a\in S_1$) \\
 \texttt{BasicConjecture.PeriodicCover.self\_mul\_pow\_d} & none & $aa^d=a$ ($a\in S_1$) \\
 \texttt{BasicConjecture.PeriodicCover.louvre\_swap} & \texttt{propext, Classical.choice, Quot.sound} & $ga\mathrel{\J} ag$ ($g\in S_0,a\in S_1$) \\
-\texttt{BasicConjecture.PeriodicCover.louvre\_equation} & \texttt{propext, Classical.choice, Quot.sound} & $e^2=e,eg'=e,\alpha y=e\Rightarrow e\le_\J\alpha g'$ \\
-\texttt{BasicConjecture.PeriodicCover.sandwiched\_leq\_meet} & \texttt{propext, Classical.choice, Quot.sound} & $a^dub^d\le_\J ab^d$ ($u\in S_0$) \\
-\texttt{BasicConjecture.PeriodicCover.louvre\_meet\_glb} & \texttt{propext, Classical.choice, Quot.sound} & $c\le_\J a,b\Rightarrow c\le_\J ab^d$ \\
-\texttt{BasicConjecture.PeriodicCover.meet\_comm} & \texttt{propext, Classical.choice, Quot.sound} & $ab^d\mathrel{\J} ba^d$ \\
-\texttt{BasicConjecture.PeriodicCover.meet\_idem} & none & $aa^d\mathrel{\J} a$ \\
-\texttt{BasicConjecture.PeriodicCover.meet\_assoc} & \texttt{propext, Classical.choice, Quot.sound} & $(ab^d)c^d\mathrel{\J} a(bc^d)^d$ \\
-\texttt{BasicConjecture.PeriodicCover.meet\_eq\_nm1} & \texttt{propext, Classical.choice, Quot.sound} & $ab^m\mathrel{\J} ab^d$ \\
-\texttt{BasicConjecture.PeriodicCover.ba\_leq\_meet} & \texttt{propext, Classical.choice, Quot.sound} & $ba\le_\J ab^d$ \\
-\texttt{BasicConjecture.PeriodicCover.h\_class\_sandwich} & none & $e_zy=y,y'e_z=y'\Rightarrow e_zw=w=we_z$ \\
-\texttt{BasicConjecture.PeriodicCover.j\_downward\_closed\_implies\_cond3} & none & $\J$-downward $B,b\in B\Rightarrow ubv\in B$ \\
-\texttt{BasicConjecture.PeriodicCover.h\_class\_closure} & \texttt{propext} & $e_xz_1=z_1,z_2e_x=z_2\Rightarrow e_x$-fixed $z_1x^{d-1}z_2$ \\
-\texttt{BasicConjecture.PeriodicCover.meet\_in\_j\_downward\_closed} & \texttt{propext, Classical.choice, Quot.sound} & $ab^d,b^da\in B$ for $\J$-downward $B$ \\
-\texttt{BasicConjecture.PeriodicCover.split\_around\_b} & \texttt{propext} & $b=b^dbb^d$ ($b\in S_1$) \\
-\texttt{BasicConjecture.PeriodicCover.cond2\_implies\_cond3\_grade0} & \texttt{propext} & $u,v\in S_0,ub^d,b^dv\in B$ + join $\Rightarrow ubv\in B$ \\
+\texttt{BasicConjecture.PeriodicCover.louvre\_equation} & \texttt{propext, Classical.choice, Quot.sound} & $e^2=e,eg'=e,\alpha y=e,g'\in S_0,\alpha\in S_1\Rightarrow e\le_\J\alpha g'$ \\
+\texttt{BasicConjecture.PeriodicCover.sandwiched\_leq\_meet} & \texttt{propext, Classical.choice, Quot.sound} & $a^dub^d\le_\J ab^d$ ($a,b\in S_1,u\in S_0$) \\
+\texttt{BasicConjecture.PeriodicCover.louvre\_meet\_glb} & \texttt{propext, Classical.choice, Quot.sound} & $a,b,c\in S_1,c\le_\J a,b\Rightarrow c\le_\J ab^d$ \\
+\texttt{BasicConjecture.PeriodicCover.meet\_comm} & \texttt{propext, Classical.choice, Quot.sound} & $a,b\in S_1\Rightarrow ab^d\mathrel{\J} ba^d$ \\
+\texttt{BasicConjecture.PeriodicCover.meet\_idem} & none & $a\in S_1\Rightarrow aa^d\mathrel{\J} a$ \\
+\texttt{BasicConjecture.PeriodicCover.meet\_assoc} & \texttt{propext, Classical.choice, Quot.sound} & $a,b,c\in S_1\Rightarrow (ab^d)c^d\mathrel{\J} a(bc^d)^d$ \\
+\texttt{BasicConjecture.PeriodicCover.meet\_eq\_nm1} & \texttt{propext, Classical.choice, Quot.sound} & $a,b\in S_1\Rightarrow ab^m\mathrel{\J} ab^d$ \\
+\texttt{BasicConjecture.PeriodicCover.ba\_leq\_meet} & \texttt{propext, Classical.choice, Quot.sound} & $a,b\in S_1\Rightarrow ba\le_\J ab^d$ \\
+\texttt{BasicConjecture.PeriodicCover.h\_class\_sandwich} & none & $e_zy=y,y'e_z=y',w:=yb^{d-1}y'\Rightarrow e_zw=w=we_z$ \\
+\texttt{BasicConjecture.PeriodicCover.j\_downward\_closed\_implies\_cond3} & none & $\J$-downward $B$ on $S_1$, $B(b)$, $\mathrm{gr}(ubv)=1\bmod m\Rightarrow B(ubv)$ \\
+\texttt{BasicConjecture.PeriodicCover.h\_class\_closure} & \texttt{propext} & $x\in S_1,e_xz_1=z_1,z_2e_x=z_2,p:=z_1x^{d-1}z_2\Rightarrow e_xx=x=xe_x\land e_xp=p=pe_x$ \\
+\texttt{BasicConjecture.PeriodicCover.meet\_in\_j\_downward\_closed} & \texttt{propext, Classical.choice, Quot.sound} & $\J$-downward $B$ on $S_1$, $a,b\in S_1$, $B(b)\Rightarrow B(ab^d)\land B(b^da)$ \\
+\texttt{BasicConjecture.PeriodicCover.split\_around\_b} & \texttt{propext} & $b\in S_1\Rightarrow b=b^dbb^d$ \\
+\texttt{BasicConjecture.PeriodicCover.cond2\_implies\_cond3\_grade0} & \texttt{propext} & pred.\ $B$ on $S$ w.\ $B(b),b\in S_1,u,v\in S_0$, left/right $b^d$-abs.\ \& 3-join $\Rightarrow B(ubv)$ \\
 \texttt{BasicConjecture.Grp.inv\_unique} & none & $ab=1\Rightarrow b=a^{-1}$ \\
 \texttt{BasicConjecture.Grp.inv\_mul\_rev} & \texttt{propext} & $(ab)^{-1}=b^{-1}a^{-1}$ \\
 \texttt{BasicConjecture.Grp.inv\_inv} & none & $(a^{-1})^{-1}=a$ \\
-\texttt{BasicConjecture.Grp.ternary\_idempotent\_abelian} & \texttt{propext} & $a\sigma(a)=1\Rightarrow H$ abelian \\
-\texttt{BasicConjecture.Grp.orbit\_product\_closure} & none & list product closure in subgroup \\
-\texttt{BasicConjecture.Grp.coset\_absorption\_to\_subgroup} & none & $s\in H_0,x\in M\cap H_0b,sx\in M\Rightarrow s\in M$ \\
-\texttt{BasicConjecture.Grp.involution\_kill} & \texttt{propext} & $x^2=1$ + dihedral closure $\Rightarrow gxg^{-1}\in M$ \\
-\texttt{BasicConjecture.Grp.bezout\_closure} & none & $g^u,g^v\in K,ua+vb=1\Rightarrow g\in K$ \\
-\texttt{BasicConjecture.Grp.any\_borel\_kill} & none & $B_0\subseteq M,u\in B_0,x\in M$ + hyp.\ $\Rightarrow B_0,B_0^-\subseteq M$ \\
+\texttt{BasicConjecture.Grp.ternary\_idempotent\_abelian} & \texttt{propext} & $\sigma$ hom., $\forall a,a\sigma(a)=1\Rightarrow H$ abelian \\
+\texttt{BasicConjecture.Grp.orbit\_product\_closure} & none & $K$ submonoid, $\forall x\in\mathrm{ws},K(x)\Rightarrow K(\mathrm{prod}(\mathrm{ws}))$ \\
+\texttt{BasicConjecture.Grp.coset\_absorption\_to\_subgroup} & none & $M$ subgrp., $(s\in H_0,x\in M\cap H_0b\Rightarrow sx\in M)\Rightarrow s\in M$ \\
+\texttt{BasicConjecture.Grp.involution\_kill} & \texttt{propext} & $x\in M\cap Tb,x^2=1$, dihedral abs.\ on $Tb\Rightarrow gxg^{-1}\in M$ \\
+\texttt{BasicConjecture.Grp.bezout\_closure} & none & $K$ pow-closed, $g^u,g^v\in K,ua+vb=1\Rightarrow g\in K$ \\
+\texttt{BasicConjecture.Grp.any\_borel\_kill} & none & $M$ subgrp., $B_0\subseteq M,x\in M,u\in B_0,(u^{-1}x\in M\Rightarrow B_0^-\subseteq M)\Rightarrow B_0,B_0^-\subseteq M$ \\
 \texttt{BasicConjecture.degenerate\_full\_subsemigroup} & \texttt{propext, Quot.sound} & on $\mathbb{N}$: $a=a$ and $\forall k>1,k\cdot 1\neq 1$ \\
 \end{longtable}}
 
 \subsection*{Reproducibility}
 
-All companion files are stored with LF line endings and verified against \texttt{SHA256SUMS}:
+All companion files are stored with LF line endings and verified against \texttt{SHA256SUMS} in the public repository:\\
+\url{https://github.com/lluiseriksson/basic-nary-absorption-2026}
 \begin{verbatim}
 sha256sum -c SHA256SUMS
 (
@@ -455,6 +457,16 @@ python3 check_tex_parity.py
 B.~Ba\v{s}i\'c,
 \emph{On absorption in semigroups and $n$-ary semigroups},
 Logical Methods in Computer Science \textbf{11}(2:15) (2015), 1-13, arXiv:1504.02899.
+
+\bibitem{Daengsaen2023}
+J.~Daengsaen and S.~Leeratanavalee,
+\emph{Semilattices of simple and regular $n$-ary semigroups},
+Semigroup Forum \textbf{107} (2023), 294-314.
+
+\bibitem{DudekMukhin2014}
+W.~A.~Dudek and V.~V.~Mukhin,
+\emph{Free covering semigroups of topological $n$-ary semigroups},
+Quasigroups and Related Systems \textbf{22} (2014), 67-70.
 
 \bibitem{Post1940}
 E.~L.~Post,
